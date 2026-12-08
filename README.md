@@ -41,6 +41,7 @@ Food-Waste-Intelligence/
 - Total estimated waste value: ₹12,36,403.01.
 - Prepared Meals had the highest waste quantity among food categories.
 - Waste patterns were analyzed by city, month, food category, and reason.
+  
 ## Requirements
 
 - Python 3.9+
