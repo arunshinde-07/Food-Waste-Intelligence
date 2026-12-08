@@ -16,7 +16,12 @@ Food-Waste-Intelligence/
 │   ├── monthly_waste_trend.png
 │   ├── waste_by_category.png
 │   └── waste_by_reason.png
+│   ├── category_summary.csv
+│   ├── city_summary.csv
+│   ├── monthly_summary.csv
+│   └── reason_summary.csv
 └── README.md
+
 ```
 
 ## Dataset
