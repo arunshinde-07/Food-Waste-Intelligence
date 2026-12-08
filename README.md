@@ -34,6 +34,13 @@ Food-Waste-Intelligence/
 
 **Important:** This is simulated data, not actual reporting from restaurants, stores, or households. Do not present its findings as real-world facts.
 
+## Key Findings
+
+- Total records analyzed: 1,200.
+- Total food waste: 14,016.67 kg.
+- Total estimated waste value: ₹12,36,403.01.
+- Prepared Meals had the highest waste quantity among food categories.
+- Waste patterns were analyzed by city, month, food category, and reason.
 ## Requirements
 
 - Python 3.9+
