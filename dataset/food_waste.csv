@@ -1,0 +1,1201 @@
+record_id,waste_date,city,source_type,food_category,quantity_kg,unit_cost_inr,waste_value_inr,waste_reason,disposition
+381,2025-01-02,Pune,Cafeteria,Meat,7.81,175.32,1369.26,Demand Forecast Error,Landfill
+773,2025-01-02,Nashik,Cafeteria,Fruits,1.76,41.54,73.11,Overproduction,Landfill
+901,2025-01-02,Pune,Cafeteria,Prepared Meals,12.58,114.26,1437.44,Overproduction,Donated
+845,2025-01-02,Dhule,Supermarket,Dairy,10.65,89.63,954.58,Overproduction,Composted
+846,2025-01-02,Mumbai,Household,Vegetables,21.95,42.58,934.62,Overproduction,Landfill
+465,2025-01-03,Nashik,Hotel,Fruits,17.26,50.84,877.55,Storage Issues,Composted
+104,2025-01-03,Nashik,Restaurant,Grains,11.72,49.66,582.03,Damaged,Composted
+1190,2025-01-03,Mumbai,Hotel,Bakery,11.0,103.01,1133.1,Storage Issues,Animal Feed
+707,2025-01-03,Pune,Household,Vegetables,6.85,43.84,300.31,Storage Issues,Landfill
+575,2025-01-03,Pune,Supermarket,Vegetables,8.62,33.27,286.77,Expired,Landfill
+303,2025-01-04,Pune,Cafeteria,Bakery,9.03,68.23,616.15,Expired,Landfill
+1070,2025-01-04,Pune,Restaurant,Grains,9.9,44.59,441.49,Overproduction,Donated
+1175,2025-01-04,Nashik,Supermarket,Vegetables,21.12,31.27,660.4,Demand Forecast Error,Landfill
+790,2025-01-05,Nashik,Supermarket,Bakery,12.18,78.44,955.37,Demand Forecast Error,Landfill
+801,2025-01-05,Pune,Supermarket,Fruits,14.57,42.41,617.94,Demand Forecast Error,Donated
+1038,2025-01-06,Nagpur,Restaurant,Meat,15.2,234.9,3570.4,Overproduction,Donated
+410,2025-01-06,Pune,Restaurant,Vegetables,5.48,30.43,166.75,Overproduction,Donated
+839,2025-01-06,Nagpur,Cafeteria,Meat,7.66,225.69,1728.76,Overproduction,Donated
+889,2025-01-06,Dhule,Restaurant,Grains,6.99,55.63,388.88,Damaged,Donated
+1121,2025-01-06,Dhule,Household,Bakery,2.57,87.35,224.5,Storage Issues,Donated
+478,2025-01-07,Nagpur,Restaurant,Vegetables,4.5,29.26,131.66,Damaged,Donated
+415,2025-01-07,Pune,Household,Fruits,7.71,48.14,371.15,Expired,Composted
+233,2025-01-08,Mumbai,Supermarket,Fruits,14.96,45.92,686.98,Overproduction,Donated
+540,2025-01-08,Pune,Restaurant,Prepared Meals,15.73,131.48,2068.2,Overproduction,Donated
+300,2025-01-08,Pune,Restaurant,Vegetables,8.56,29.63,253.65,Storage Issues,Composted
+1167,2025-01-09,Pune,Supermarket,Meat,18.1,262.33,4748.11,Overproduction,Donated
+369,2025-01-09,Pune,Supermarket,Vegetables,7.07,26.27,185.72,Overproduction,Composted
+821,2025-01-09,Nashik,Household,Prepared Meals,20.07,147.36,2957.51,Damaged,Composted
+272,2025-01-09,Mumbai,Supermarket,Bakery,3.88,96.33,373.76,Demand Forecast Error,Composted
+170,2025-01-09,Mumbai,Supermarket,Vegetables,16.61,38.15,633.74,Expired,Landfill
+429,2025-01-10,Dhule,Restaurant,Prepared Meals,9.66,141.95,1371.22,Damaged,Composted
+1180,2025-01-10,Nagpur,Household,Vegetables,7.8,31.42,245.11,Overproduction,Donated
+454,2025-01-10,Pune,Hotel,Bakery,10.18,105.66,1075.58,Storage Issues,Animal Feed
+830,2025-01-11,Mumbai,Restaurant,Fruits,2.11,71.5,150.86,Expired,Composted
+138,2025-01-12,Pune,Hotel,Fruits,17.18,46.03,790.84,Demand Forecast Error,Composted
+385,2025-01-12,Pune,Supermarket,Bakery,6.67,81.6,544.3,Overproduction,Composted
+787,2025-01-12,Dhule,Supermarket,Prepared Meals,12.67,141.4,1791.5,Expired,Composted
+147,2025-01-13,Nashik,Restaurant,Fruits,4.25,54.09,229.87,Demand Forecast Error,Donated
+663,2025-01-13,Nagpur,Restaurant,Fruits,6.63,63.35,420.04,Overproduction,Composted
+970,2025-01-14,Pune,Household,Vegetables,23.53,39.76,935.62,Storage Issues,Landfill
+117,2025-01-14,Pune,Cafeteria,Vegetables,24.65,33.08,815.47,Demand Forecast Error,Landfill
+844,2025-01-14,Mumbai,Household,Bakery,40.13,98.14,3938.27,Expired,Landfill
+328,2025-01-14,Nagpur,Supermarket,Grains,8.61,35.18,302.9,Damaged,Donated
+870,2025-01-15,Mumbai,Supermarket,Dairy,18.1,55.85,1010.97,Expired,Landfill
+817,2025-01-16,Mumbai,Restaurant,Vegetables,10.91,34.42,375.55,Damaged,Donated
+56,2025-01-16,Mumbai,Household,Fruits,8.95,66.68,596.76,Overproduction,Composted
+562,2025-01-16,Mumbai,Restaurant,Prepared Meals,7.15,115.44,825.42,Demand Forecast Error,Landfill
+1099,2025-01-16,Nashik,Hotel,Meat,10.35,207.52,2147.88,Overproduction,Donated
+1019,2025-01-16,Pune,Supermarket,Meat,21.66,285.63,6186.69,Damaged,Composted
+250,2025-01-16,Mumbai,Supermarket,Meat,24.88,237.94,5919.87,Overproduction,Composted
+902,2025-01-16,Nagpur,Hotel,Meat,17.4,218.24,3797.37,Storage Issues,Animal Feed
+1110,2025-01-17,Mumbai,Hotel,Dairy,10.38,56.07,581.97,Expired,Composted
+811,2025-01-17,Mumbai,Household,Grains,11.02,42.5,468.33,Demand Forecast Error,Composted
+397,2025-01-17,Pune,Restaurant,Vegetables,6.17,37.49,231.33,Damaged,Composted
+352,2025-01-17,Pune,Restaurant,Dairy,9.19,80.15,736.57,Storage Issues,Animal Feed
+574,2025-01-18,Mumbai,Restaurant,Prepared Meals,12.32,165.21,2035.38,Damaged,Donated
+584,2025-01-19,Nashik,Restaurant,Dairy,13.57,90.51,1228.18,Overproduction,Composted
+848,2025-01-19,Nashik,Cafeteria,Vegetables,3.86,37.49,144.69,Expired,Landfill
+699,2025-01-19,Pune,Cafeteria,Prepared Meals,16.51,141.89,2342.57,Expired,Landfill
+546,2025-01-20,Mumbai,Restaurant,Fruits,9.43,42.48,400.55,Damaged,Composted
+898,2025-01-20,Pune,Restaurant,Vegetables,19.9,43.45,864.6,Overproduction,Donated
+887,2025-01-20,Dhule,Restaurant,Meat,20.66,178.6,3689.81,Damaged,Composted
+542,2025-01-21,Mumbai,Restaurant,Prepared Meals,32.16,180.63,5809.05,Demand Forecast Error,Composted
+858,2025-01-21,Mumbai,Hotel,Fruits,15.49,41.85,648.19,Overproduction,Animal Feed
+1026,2025-01-21,Dhule,Cafeteria,Prepared Meals,30.68,156.84,4811.79,Storage Issues,Landfill
+1021,2025-01-21,Pune,Supermarket,Dairy,17.35,69.89,1212.59,Storage Issues,Donated
+150,2025-01-22,Pune,Household,Grains,4.48,40.82,182.89,Damaged,Composted
+1136,2025-01-22,Pune,Supermarket,Prepared Meals,7.66,172.45,1320.98,Expired,Landfill
+619,2025-01-23,Pune,Restaurant,Prepared Meals,31.59,160.34,5065.04,Overproduction,Composted
+279,2025-01-24,Pune,Supermarket,Vegetables,5.52,39.88,220.16,Overproduction,Donated
+36,2025-01-24,Nashik,Restaurant,Bakery,5.61,69.51,389.94,Overproduction,Composted
+1035,2025-01-25,Pune,Cafeteria,Meat,11.93,203.45,2427.16,Overproduction,Donated
+45,2025-01-25,Nashik,Restaurant,Vegetables,16.65,29.46,490.52,Storage Issues,Donated
+518,2025-01-25,Pune,Cafeteria,Prepared Meals,13.51,130.03,1756.73,Expired,Composted
+387,2025-01-25,Mumbai,Cafeteria,Fruits,15.16,56.68,859.24,Expired,Composted
+899,2025-01-26,Pune,Supermarket,Fruits,9.49,68.9,653.86,Storage Issues,Composted
+1022,2025-01-27,Pune,Cafeteria,Vegetables,15.82,42.63,674.35,Overproduction,Animal Feed
+659,2025-01-27,Nagpur,Restaurant,Vegetables,11.54,27.16,313.47,Storage Issues,Landfill
+1055,2025-01-28,Nagpur,Cafeteria,Meat,24.17,230.33,5567.08,Expired,Animal Feed
+69,2025-01-28,Nashik,Supermarket,Fruits,9.31,65.64,611.08,Overproduction,Donated
+1027,2025-01-29,Mumbai,Supermarket,Fruits,17.98,52.56,945.12,Damaged,Donated
+127,2025-01-29,Mumbai,Supermarket,Dairy,10.45,81.69,853.69,Storage Issues,Landfill
+217,2025-01-29,Pune,Restaurant,Grains,23.42,50.53,1183.35,Demand Forecast Error,Donated
+1096,2025-01-30,Pune,Restaurant,Vegetables,14.76,26.79,395.4,Storage Issues,Landfill
+439,2025-01-30,Pune,Supermarket,Fruits,7.74,51.52,398.75,Damaged,Landfill
+280,2025-01-31,Pune,Restaurant,Vegetables,8.31,35.76,297.17,Overproduction,Donated
+1122,2025-01-31,Nagpur,Restaurant,Dairy,12.67,61.09,773.95,Demand Forecast Error,Donated
+431,2025-01-31,Mumbai,Supermarket,Vegetables,9.31,42.36,394.38,Expired,Landfill
+246,2025-01-31,Mumbai,Restaurant,Grains,7.96,53.76,427.92,Demand Forecast Error,Animal Feed
+678,2025-01-31,Mumbai,Restaurant,Bakery,15.74,105.91,1667.1,Overproduction,Composted
+196,2025-02-01,Pune,Cafeteria,Fruits,7.81,51.17,399.67,Expired,Animal Feed
+7,2025-02-01,Mumbai,Restaurant,Grains,19.84,38.51,764.02,Storage Issues,Landfill
+881,2025-02-01,Nashik,Cafeteria,Fruits,14.29,60.86,869.75,Overproduction,Landfill
+753,2025-02-01,Mumbai,Hotel,Dairy,17.79,77.84,1384.78,Overproduction,Animal Feed
+728,2025-02-02,Pune,Household,Vegetables,14.58,30.57,445.66,Storage Issues,Animal Feed
+172,2025-02-02,Nashik,Household,Vegetables,1.49,44.99,67.04,Expired,Animal Feed
+695,2025-02-02,Nashik,Household,Fruits,5.01,62.68,314.03,Storage Issues,Landfill
+1,2025-02-02,Nagpur,Hotel,Vegetables,7.63,28.86,220.23,Overproduction,Composted
+359,2025-02-03,Nashik,Supermarket,Vegetables,30.9,45.24,1398.05,Expired,Composted
+133,2025-02-03,Pune,Cafeteria,Bakery,1.45,93.29,135.27,Overproduction,Composted
+910,2025-02-03,Nagpur,Hotel,Prepared Meals,10.2,178.14,1817.07,Demand Forecast Error,Donated
+826,2025-02-03,Mumbai,Supermarket,Fruits,2.19,41.84,91.63,Overproduction,Landfill
+33,2025-02-03,Pune,Supermarket,Bakery,4.44,85.08,377.75,Expired,Composted
+700,2025-02-04,Mumbai,Supermarket,Fruits,29.89,64.55,1929.26,Overproduction,Donated
+791,2025-02-04,Pune,Cafeteria,Meat,6.08,215.63,1311.0,Demand Forecast Error,Donated
+376,2025-02-04,Mumbai,Hotel,Vegetables,11.17,40.47,452.01,Expired,Landfill
+977,2025-02-04,Pune,Hotel,Prepared Meals,17.2,149.09,2564.38,Overproduction,Composted
+10,2025-02-04,Nashik,Restaurant,Fruits,4.53,50.95,230.81,Overproduction,Donated
+581,2025-02-04,Nashik,Household,Prepared Meals,9.19,159.18,1462.83,Expired,Landfill
+243,2025-02-04,Nagpur,Hotel,Vegetables,6.94,35.44,245.99,Storage Issues,Donated
+674,2025-02-04,Pune,Supermarket,Vegetables,4.78,43.61,208.45,Overproduction,Composted
+951,2025-02-04,Mumbai,Restaurant,Bakery,11.59,94.98,1100.77,Storage Issues,Donated
+218,2025-02-05,Pune,Restaurant,Vegetables,11.96,28.34,338.98,Demand Forecast Error,Animal Feed
+87,2025-02-05,Pune,Restaurant,Fruits,12.8,55.03,704.36,Overproduction,Donated
+588,2025-02-06,Mumbai,Restaurant,Meat,4.59,237.72,1091.11,Damaged,Composted
+891,2025-02-06,Pune,Household,Bakery,8.0,77.7,621.58,Damaged,Landfill
+258,2025-02-07,Pune,Supermarket,Grains,11.19,48.47,542.33,Damaged,Donated
+580,2025-02-07,Pune,Cafeteria,Dairy,12.23,63.66,778.57,Expired,Composted
+583,2025-02-08,Pune,Restaurant,Bakery,16.29,85.51,1392.95,Demand Forecast Error,Landfill
+460,2025-02-08,Nagpur,Supermarket,Prepared Meals,16.25,105.52,1714.74,Storage Issues,Composted
+1166,2025-02-08,Pune,Hotel,Bakery,9.5,70.6,670.73,Demand Forecast Error,Donated
+818,2025-02-08,Pune,Household,Vegetables,9.95,43.74,435.17,Storage Issues,Donated
+171,2025-02-08,Dhule,Supermarket,Dairy,4.68,62.41,292.09,Storage Issues,Composted
+516,2025-02-08,Nashik,Supermarket,Bakery,7.77,109.24,848.8,Demand Forecast Error,Landfill
+322,2025-02-09,Mumbai,Restaurant,Grains,35.05,52.72,1847.82,Overproduction,Animal Feed
+480,2025-02-09,Mumbai,Hotel,Fruits,13.0,62.81,816.59,Storage Issues,Animal Feed
+310,2025-02-09,Pune,Restaurant,Fruits,5.34,52.19,278.68,Storage Issues,Donated
+808,2025-02-10,Mumbai,Restaurant,Bakery,14.55,91.71,1334.38,Demand Forecast Error,Animal Feed
+873,2025-02-11,Pune,Supermarket,Bakery,11.28,79.35,895.04,Damaged,Landfill
+501,2025-02-11,Pune,Household,Bakery,3.35,90.43,302.94,Expired,Composted
+120,2025-02-11,Pune,Household,Meat,10.03,211.48,2121.16,Demand Forecast Error,Donated
+1020,2025-02-12,Nashik,Household,Bakery,8.9,95.06,846.06,Demand Forecast Error,Donated
+538,2025-02-12,Mumbai,Supermarket,Fruits,1.96,62.2,121.91,Damaged,Composted
+726,2025-02-12,Nagpur,Restaurant,Grains,14.25,36.93,526.27,Expired,Composted
+365,2025-02-12,Pune,Household,Meat,14.39,237.56,3418.54,Storage Issues,Donated
+1157,2025-02-13,Nagpur,Restaurant,Bakery,8.23,109.23,898.95,Damaged,Donated
+778,2025-02-13,Pune,Household,Grains,15.4,56.43,869.02,Overproduction,Animal Feed
+313,2025-02-13,Mumbai,Restaurant,Grains,6.39,47.64,304.42,Overproduction,Composted
+497,2025-02-13,Nashik,Cafeteria,Dairy,15.57,59.93,933.17,Demand Forecast Error,Composted
+1050,2025-02-13,Nashik,Supermarket,Prepared Meals,3.39,165.01,559.38,Expired,Composted
+863,2025-02-13,Nashik,Supermarket,Dairy,14.32,59.79,856.18,Expired,Composted
+946,2025-02-13,Nagpur,Cafeteria,Fruits,5.59,43.22,241.61,Damaged,Animal Feed
+724,2025-02-13,Mumbai,Hotel,Prepared Meals,12.49,165.8,2070.88,Expired,Landfill
+198,2025-02-13,Pune,Supermarket,Dairy,4.65,56.83,264.24,Demand Forecast Error,Composted
+418,2025-02-14,Nashik,Household,Grains,20.62,57.41,1183.76,Expired,Landfill
+784,2025-02-14,Pune,Restaurant,Meat,6.57,244.12,1603.87,Expired,Landfill
+783,2025-02-14,Dhule,Restaurant,Vegetables,16.21,27.18,440.61,Expired,Composted
+386,2025-02-14,Nashik,Restaurant,Meat,2.63,204.42,537.63,Overproduction,Composted
+436,2025-02-15,Mumbai,Household,Prepared Meals,11.68,130.83,1528.08,Overproduction,Donated
+874,2025-02-15,Pune,Supermarket,Vegetables,8.69,44.76,388.96,Overproduction,Donated
+221,2025-02-16,Pune,Cafeteria,Bakery,12.04,82.35,991.45,Overproduction,Composted
+18,2025-02-16,Pune,Supermarket,Fruits,4.5,55.08,247.88,Demand Forecast Error,Donated
+759,2025-02-16,Dhule,Supermarket,Prepared Meals,9.25,113.13,1046.48,Demand Forecast Error,Landfill
+1005,2025-02-16,Mumbai,Restaurant,Dairy,7.79,82.21,640.39,Overproduction,Composted
+157,2025-02-16,Pune,Hotel,Fruits,15.92,44.99,716.18,Expired,Landfill
+945,2025-02-17,Pune,Supermarket,Vegetables,6.54,41.24,269.7,Overproduction,Composted
+434,2025-02-17,Pune,Household,Grains,14.64,40.27,589.57,Expired,Composted
+705,2025-02-17,Pune,Restaurant,Grains,6.3,37.94,239.05,Demand Forecast Error,Donated
+74,2025-02-17,Nashik,Household,Prepared Meals,11.38,180.23,2051.01,Expired,Landfill
+670,2025-02-18,Mumbai,Supermarket,Vegetables,5.89,43.3,255.03,Overproduction,Donated
+948,2025-02-18,Pune,Restaurant,Prepared Meals,1.08,174.04,187.96,Demand Forecast Error,Donated
+443,2025-02-18,Pune,Supermarket,Prepared Meals,10.88,125.83,1369.03,Damaged,Composted
+414,2025-02-18,Pune,Supermarket,Meat,11.89,220.88,2626.26,Expired,Animal Feed
+604,2025-02-19,Pune,Household,Prepared Meals,5.63,109.2,614.81,Expired,Landfill
+823,2025-02-19,Mumbai,Restaurant,Fruits,22.68,50.13,1136.97,Overproduction,Donated
+721,2025-02-20,Mumbai,Restaurant,Vegetables,8.36,44.44,371.53,Expired,Landfill
+682,2025-02-20,Pune,Restaurant,Fruits,8.53,42.9,365.91,Demand Forecast Error,Composted
+1090,2025-02-21,Pune,Restaurant,Fruits,12.62,49.33,622.59,Expired,Landfill
+118,2025-02-21,Nashik,Cafeteria,Bakery,14.36,97.55,1400.76,Expired,Composted
+462,2025-02-21,Nashik,Household,Vegetables,9.83,42.97,422.37,Demand Forecast Error,Composted
+620,2025-02-21,Dhule,Household,Bakery,13.91,67.76,942.6,Overproduction,Donated
+306,2025-02-21,Pune,Cafeteria,Prepared Meals,16.36,118.34,1935.98,Demand Forecast Error,Landfill
+100,2025-02-21,Pune,Restaurant,Fruits,26.62,59.13,1574.05,Overproduction,Landfill
+769,2025-02-21,Mumbai,Cafeteria,Dairy,6.9,84.55,583.41,Expired,Landfill
+241,2025-02-21,Nagpur,Supermarket,Bakery,18.94,96.28,1823.5,Damaged,Donated
+1187,2025-02-21,Pune,Restaurant,Fruits,15.22,47.75,726.81,Demand Forecast Error,Donated
+329,2025-02-21,Mumbai,Restaurant,Vegetables,15.98,28.71,458.83,Storage Issues,Composted
+834,2025-02-22,Mumbai,Hotel,Bakery,5.05,98.52,497.53,Expired,Landfill
+924,2025-02-22,Dhule,Supermarket,Prepared Meals,2.66,134.06,356.6,Overproduction,Animal Feed
+1063,2025-02-22,Pune,Supermarket,Prepared Meals,9.78,170.96,1671.98,Expired,Composted
+528,2025-02-22,Pune,Restaurant,Prepared Meals,25.39,155.73,3954.0,Storage Issues,Donated
+408,2025-02-22,Pune,Supermarket,Fruits,16.29,62.66,1020.75,Expired,Composted
+256,2025-02-22,Nagpur,Supermarket,Vegetables,10.14,38.83,393.73,Expired,Composted
+752,2025-02-23,Mumbai,Supermarket,Grains,10.29,48.48,498.82,Overproduction,Donated
+975,2025-02-23,Pune,Cafeteria,Bakery,3.33,86.98,289.65,Storage Issues,Animal Feed
+522,2025-02-23,Nagpur,Restaurant,Bakery,6.61,80.43,531.65,Expired,Landfill
+457,2025-02-24,Dhule,Household,Grains,11.53,39.44,454.74,Expired,Composted
+1104,2025-02-24,Pune,Household,Vegetables,18.26,26.32,480.68,Overproduction,Animal Feed
+938,2025-02-24,Mumbai,Supermarket,Prepared Meals,29.87,151.2,4516.34,Expired,Composted
+390,2025-02-25,Pune,Household,Prepared Meals,33.63,122.03,4104.01,Overproduction,Donated
+182,2025-02-25,Pune,Supermarket,Grains,9.47,42.15,399.13,Expired,Composted
+273,2025-02-25,Mumbai,Restaurant,Meat,3.8,242.92,923.09,Overproduction,Composted
+357,2025-02-25,Mumbai,Restaurant,Prepared Meals,9.74,107.07,1042.9,Expired,Composted
+533,2025-02-26,Mumbai,Cafeteria,Bakery,6.07,100.96,612.84,Overproduction,Composted
+536,2025-02-26,Nagpur,Cafeteria,Fruits,25.8,67.99,1754.1,Damaged,Donated
+58,2025-02-26,Pune,Supermarket,Fruits,20.77,54.85,1139.15,Expired,Landfill
+961,2025-02-26,Pune,Cafeteria,Meat,5.07,177.89,901.88,Storage Issues,Donated
+1046,2025-02-26,Pune,Hotel,Vegetables,18.57,35.16,652.98,Damaged,Animal Feed
+884,2025-02-26,Mumbai,Hotel,Dairy,5.18,64.26,332.85,Expired,Composted
+937,2025-02-27,Pune,Restaurant,Prepared Meals,25.52,136.14,3474.36,Overproduction,Donated
+847,2025-02-27,Nashik,Cafeteria,Grains,8.06,49.13,396.01,Overproduction,Donated
+750,2025-02-27,Pune,Supermarket,Bakery,6.48,98.22,636.45,Damaged,Composted
+287,2025-02-28,Mumbai,Supermarket,Fruits,5.85,62.89,367.9,Demand Forecast Error,Landfill
+178,2025-02-28,Pune,Household,Dairy,12.89,86.99,1121.28,Demand Forecast Error,Animal Feed
+83,2025-02-28,Mumbai,Supermarket,Bakery,5.96,68.18,406.38,Storage Issues,Donated
+1076,2025-03-01,Pune,Restaurant,Meat,6.9,218.28,1506.15,Overproduction,Landfill
+467,2025-03-02,Mumbai,Cafeteria,Fruits,4.37,67.0,292.79,Damaged,Landfill
+187,2025-03-02,Nashik,Restaurant,Prepared Meals,5.59,120.54,673.82,Storage Issues,Composted
+41,2025-03-02,Pune,Restaurant,Prepared Meals,36.95,180.4,6665.81,Demand Forecast Error,Composted
+623,2025-03-02,Mumbai,Cafeteria,Grains,19.57,56.83,1112.14,Damaged,Donated
+350,2025-03-02,Pune,Restaurant,Fruits,9.91,70.79,701.53,Demand Forecast Error,Donated
+1078,2025-03-02,Mumbai,Supermarket,Fruits,5.13,54.58,279.97,Demand Forecast Error,Donated
+532,2025-03-02,Pune,Supermarket,Vegetables,15.12,35.73,540.31,Damaged,Composted
+168,2025-03-02,Pune,Household,Bakery,11.12,98.56,1096.04,Storage Issues,Composted
+703,2025-03-03,Mumbai,Household,Prepared Meals,8.49,119.18,1011.87,Expired,Composted
+685,2025-03-03,Pune,Cafeteria,Meat,2.03,206.12,418.42,Damaged,Landfill
+704,2025-03-04,Nashik,Cafeteria,Dairy,16.28,56.02,912.03,Expired,Composted
+262,2025-03-04,Nashik,Restaurant,Prepared Meals,5.98,144.17,862.15,Overproduction,Landfill
+1193,2025-03-04,Mumbai,Supermarket,Dairy,6.59,62.56,412.26,Demand Forecast Error,Landfill
+411,2025-03-05,Mumbai,Household,Prepared Meals,12.49,128.38,1603.41,Demand Forecast Error,Donated
+259,2025-03-05,Mumbai,Restaurant,Fruits,21.79,63.97,1393.97,Expired,Landfill
+544,2025-03-05,Pune,Supermarket,Grains,2.28,43.71,99.65,Demand Forecast Error,Animal Feed
+1032,2025-03-05,Pune,Supermarket,Grains,27.81,39.31,1093.31,Overproduction,Composted
+908,2025-03-05,Nagpur,Restaurant,Fruits,8.77,70.79,620.87,Overproduction,Composted
+1174,2025-03-06,Pune,Household,Grains,14.64,42.1,616.41,Overproduction,Donated
+661,2025-03-06,Pune,Household,Bakery,4.21,82.12,345.71,Demand Forecast Error,Composted
+761,2025-03-06,Dhule,Hotel,Prepared Meals,11.49,126.77,1456.61,Overproduction,Composted
+230,2025-03-06,Mumbai,Hotel,Dairy,28.05,64.89,1820.12,Overproduction,Landfill
+251,2025-03-07,Dhule,Household,Dairy,7.97,78.16,622.97,Demand Forecast Error,Donated
+392,2025-03-07,Nashik,Hotel,Prepared Meals,3.31,138.06,456.98,Demand Forecast Error,Landfill
+349,2025-03-07,Nashik,Cafeteria,Grains,2.73,35.57,97.11,Expired,Composted
+1106,2025-03-08,Pune,Hotel,Meat,8.3,210.67,1748.59,Expired,Landfill
+912,2025-03-08,Mumbai,Restaurant,Dairy,25.91,66.33,1718.67,Damaged,Donated
+635,2025-03-08,Mumbai,Cafeteria,Dairy,8.95,78.95,706.62,Overproduction,Composted
+23,2025-03-08,Mumbai,Supermarket,Meat,31.16,191.95,5981.03,Overproduction,Donated
+469,2025-03-08,Pune,Cafeteria,Bakery,1.97,84.81,167.08,Overproduction,Composted
+564,2025-03-08,Pune,Household,Dairy,20.63,56.55,1166.53,Storage Issues,Landfill
+253,2025-03-10,Pune,Supermarket,Grains,17.11,52.31,894.95,Overproduction,Donated
+72,2025-03-11,Dhule,Supermarket,Vegetables,4.35,41.57,180.85,Overproduction,Composted
+1178,2025-03-11,Dhule,Cafeteria,Fruits,7.07,51.15,361.62,Overproduction,Composted
+1115,2025-03-12,Nashik,Supermarket,Fruits,10.55,47.31,499.17,Overproduction,Donated
+523,2025-03-12,Pune,Supermarket,Grains,12.95,35.42,458.63,Overproduction,Landfill
+888,2025-03-12,Nagpur,Cafeteria,Vegetables,4.39,26.39,115.84,Storage Issues,Composted
+1113,2025-03-12,Nashik,Hotel,Meat,4.85,247.77,1201.69,Overproduction,Donated
+543,2025-03-13,Nagpur,Cafeteria,Grains,33.03,48.76,1610.58,Demand Forecast Error,Donated
+398,2025-03-13,Pune,Supermarket,Bakery,13.18,82.76,1090.78,Storage Issues,Animal Feed
+52,2025-03-13,Pune,Household,Grains,8.18,49.35,403.69,Demand Forecast Error,Composted
+993,2025-03-13,Pune,Cafeteria,Meat,32.09,190.92,6126.78,Storage Issues,Landfill
+838,2025-03-14,Pune,Restaurant,Vegetables,6.33,26.71,169.09,Overproduction,Animal Feed
+426,2025-03-14,Mumbai,Restaurant,Fruits,8.14,49.46,402.64,Demand Forecast Error,Composted
+102,2025-03-14,Pune,Restaurant,Fruits,5.72,61.76,353.24,Damaged,Composted
+9,2025-03-15,Pune,Supermarket,Prepared Meals,6.08,133.3,810.45,Overproduction,Donated
+339,2025-03-15,Pune,Cafeteria,Grains,4.58,52.14,238.81,Overproduction,Landfill
+664,2025-03-15,Nashik,Hotel,Meat,22.56,207.26,4675.82,Demand Forecast Error,Landfill
+872,2025-03-15,Pune,Supermarket,Dairy,4.12,54.25,223.52,Expired,Composted
+1085,2025-03-15,Mumbai,Hotel,Bakery,6.49,89.06,578.02,Overproduction,Donated
+224,2025-03-15,Nashik,Restaurant,Prepared Meals,4.66,178.69,832.71,Damaged,Donated
+653,2025-03-15,Pune,Hotel,Bakery,11.94,78.31,934.99,Expired,Composted
+735,2025-03-18,Pune,Household,Meat,11.62,212.18,2465.53,Storage Issues,Donated
+1072,2025-03-18,Mumbai,Supermarket,Vegetables,8.8,30.89,271.81,Demand Forecast Error,Landfill
+142,2025-03-20,Pune,Supermarket,Bakery,13.47,81.5,1097.75,Overproduction,Donated
+903,2025-03-21,Nashik,Supermarket,Fruits,16.72,50.2,839.29,Expired,Composted
+964,2025-03-21,Pune,Supermarket,Grains,9.19,35.12,322.72,Demand Forecast Error,Donated
+363,2025-03-23,Mumbai,Supermarket,Bakery,11.08,68.45,758.39,Overproduction,Composted
+78,2025-03-24,Mumbai,Supermarket,Vegetables,5.41,32.64,176.58,Storage Issues,Donated
+976,2025-03-24,Pune,Supermarket,Dairy,16.21,89.05,1443.43,Damaged,Composted
+32,2025-03-24,Pune,Household,Grains,12.07,54.0,651.77,Overproduction,Donated
+412,2025-03-25,Pune,Supermarket,Vegetables,20.63,36.45,751.95,Damaged,Donated
+567,2025-03-25,Nagpur,Restaurant,Grains,12.78,38.5,492.01,Demand Forecast Error,Animal Feed
+626,2025-03-26,Mumbai,Cafeteria,Grains,11.18,36.64,409.62,Overproduction,Landfill
+326,2025-03-26,Nagpur,Supermarket,Dairy,8.1,54.6,442.26,Expired,Landfill
+486,2025-03-26,Nashik,Restaurant,Prepared Meals,4.63,163.81,758.45,Overproduction,Landfill
+1112,2025-03-26,Nagpur,Restaurant,Fruits,9.42,70.07,660.03,Overproduction,Donated
+637,2025-03-27,Nagpur,Hotel,Dairy,7.79,87.45,681.25,Storage Issues,Donated
+148,2025-03-27,Nashik,Household,Fruits,3.93,65.09,255.8,Storage Issues,Landfill
+566,2025-03-28,Nagpur,Cafeteria,Grains,1.79,41.65,74.56,Overproduction,Donated
+510,2025-03-28,Pune,Household,Dairy,8.61,73.5,632.8,Storage Issues,Composted
+327,2025-03-28,Pune,Supermarket,Dairy,9.14,52.7,481.67,Storage Issues,Donated
+719,2025-03-28,Dhule,Hotel,Prepared Meals,8.78,132.44,1162.78,Storage Issues,Donated
+832,2025-03-29,Mumbai,Supermarket,Vegetables,12.74,28.33,360.94,Overproduction,Animal Feed
+97,2025-03-29,Pune,Cafeteria,Prepared Meals,5.08,136.85,695.21,Overproduction,Donated
+189,2025-03-29,Pune,Household,Prepared Meals,13.79,181.66,2505.11,Expired,Composted
+593,2025-03-29,Nagpur,Supermarket,Grains,6.01,47.06,282.82,Overproduction,Landfill
+854,2025-03-29,Pune,Cafeteria,Meat,4.56,227.01,1035.17,Overproduction,Donated
+1047,2025-03-29,Pune,Restaurant,Dairy,11.49,66.86,768.24,Expired,Landfill
+384,2025-03-29,Mumbai,Restaurant,Vegetables,2.97,44.78,132.98,Overproduction,Donated
+1124,2025-03-30,Pune,Cafeteria,Vegetables,8.26,44.83,370.29,Damaged,Donated
+857,2025-03-31,Nagpur,Supermarket,Dairy,6.98,66.46,463.91,Expired,Composted
+1013,2025-03-31,Dhule,Cafeteria,Prepared Meals,3.43,141.04,483.75,Overproduction,Donated
+315,2025-03-31,Pune,Restaurant,Meat,11.94,264.31,3155.81,Storage Issues,Animal Feed
+119,2025-03-31,Pune,Hotel,Prepared Meals,10.91,134.31,1465.33,Expired,Composted
+1107,2025-03-31,Nashik,Household,Bakery,18.37,109.46,2010.77,Demand Forecast Error,Animal Feed
+989,2025-03-31,Dhule,Household,Fruits,3.96,66.05,261.55,Expired,Composted
+831,2025-03-31,Mumbai,Restaurant,Meat,5.65,257.23,1453.35,Overproduction,Donated
+508,2025-04-01,Nagpur,Supermarket,Fruits,17.33,41.91,726.29,Overproduction,Composted
+925,2025-04-01,Pune,Restaurant,Prepared Meals,4.08,116.22,474.18,Storage Issues,Landfill
+617,2025-04-02,Pune,Restaurant,Fruits,6.04,59.77,361.0,Overproduction,Composted
+483,2025-04-02,Nagpur,Supermarket,Meat,8.09,268.09,2168.86,Demand Forecast Error,Composted
+568,2025-04-02,Mumbai,Supermarket,Vegetables,12.74,45.28,576.89,Storage Issues,Landfill
+696,2025-04-03,Mumbai,Supermarket,Fruits,17.3,45.52,787.55,Damaged,Composted
+919,2025-04-03,Mumbai,Restaurant,Bakery,3.6,75.84,273.01,Storage Issues,Donated
+933,2025-04-04,Mumbai,Hotel,Vegetables,8.49,38.11,323.57,Storage Issues,Donated
+346,2025-04-04,Nashik,Household,Dairy,10.05,54.57,548.46,Expired,Composted
+1179,2025-04-05,Mumbai,Cafeteria,Fruits,16.44,67.76,1113.91,Overproduction,Donated
+380,2025-04-06,Dhule,Household,Dairy,5.65,60.1,339.56,Demand Forecast Error,Animal Feed
+211,2025-04-06,Pune,Restaurant,Bakery,2.28,84.22,192.03,Overproduction,Animal Feed
+209,2025-04-07,Pune,Restaurant,Vegetables,17.99,39.36,708.06,Expired,Composted
+292,2025-04-08,Nashik,Household,Meat,14.19,241.47,3426.42,Demand Forecast Error,Landfill
+206,2025-04-08,Pune,Household,Bakery,14.61,65.78,961.04,Expired,Landfill
+618,2025-04-08,Pune,Supermarket,Vegetables,9.98,40.49,404.1,Damaged,Composted
+744,2025-04-09,Mumbai,Restaurant,Vegetables,19.82,26.51,525.49,Expired,Landfill
+1011,2025-04-09,Pune,Restaurant,Dairy,10.87,88.51,962.11,Overproduction,Donated
+1123,2025-04-09,Nagpur,Restaurant,Prepared Meals,21.31,134.18,2859.32,Storage Issues,Donated
+890,2025-04-09,Pune,Supermarket,Vegetables,6.27,39.17,245.61,Expired,Animal Feed
+509,2025-04-09,Nashik,Hotel,Meat,8.17,225.95,1846.04,Expired,Composted
+779,2025-04-09,Nashik,Restaurant,Vegetables,19.87,43.19,858.21,Overproduction,Composted
+216,2025-04-10,Nashik,Supermarket,Grains,11.18,41.87,468.15,Overproduction,Donated
+143,2025-04-11,Dhule,Supermarket,Grains,15.69,55.65,873.2,Damaged,Donated
+281,2025-04-11,Mumbai,Supermarket,Fruits,18.38,57.84,1063.17,Overproduction,Landfill
+505,2025-04-11,Nashik,Supermarket,Bakery,5.03,97.31,489.49,Overproduction,Donated
+950,2025-04-12,Pune,Restaurant,Dairy,11.12,81.08,901.56,Demand Forecast Error,Composted
+111,2025-04-12,Pune,Restaurant,Meat,5.75,221.23,1272.06,Expired,Composted
+39,2025-04-12,Pune,Cafeteria,Prepared Meals,5.43,123.03,668.03,Expired,Composted
+413,2025-04-12,Mumbai,Household,Vegetables,2.3,41.59,95.65,Overproduction,Donated
+1192,2025-04-12,Nashik,Cafeteria,Fruits,9.51,55.87,531.36,Damaged,Donated
+1028,2025-04-13,Mumbai,Restaurant,Dairy,6.74,66.69,449.5,Overproduction,Composted
+152,2025-04-13,Mumbai,Restaurant,Fruits,5.89,44.45,261.82,Expired,Composted
+314,2025-04-13,Mumbai,Hotel,Meat,17.11,168.28,2879.34,Demand Forecast Error,Donated
+399,2025-04-13,Nashik,Restaurant,Meat,11.46,185.63,2127.38,Expired,Landfill
+299,2025-04-14,Mumbai,Restaurant,Dairy,3.53,66.24,233.81,Expired,Composted
+573,2025-04-14,Pune,Supermarket,Dairy,8.3,75.83,629.35,Damaged,Composted
+534,2025-04-14,Pune,Restaurant,Prepared Meals,6.19,178.61,1105.6,Storage Issues,Composted
+814,2025-04-14,Pune,Cafeteria,Meat,2.86,228.09,652.33,Damaged,Donated
+450,2025-04-15,Nagpur,Supermarket,Dairy,2.72,75.0,204.0,Expired,Composted
+481,2025-04-16,Mumbai,Supermarket,Dairy,19.49,81.97,1597.61,Storage Issues,Composted
+96,2025-04-16,Pune,Restaurant,Vegetables,7.13,43.29,308.65,Overproduction,Donated
+855,2025-04-16,Mumbai,Supermarket,Fruits,35.56,67.58,2403.12,Overproduction,Composted
+841,2025-04-16,Nashik,Cafeteria,Dairy,9.13,59.75,545.49,Overproduction,Landfill
+495,2025-04-16,Pune,Supermarket,Vegetables,4.6,42.72,196.53,Storage Issues,Donated
+660,2025-04-16,Pune,Supermarket,Meat,2.65,169.46,449.07,Expired,Animal Feed
+1114,2025-04-17,Mumbai,Cafeteria,Grains,3.25,44.33,144.08,Overproduction,Landfill
+342,2025-04-17,Nagpur,Supermarket,Grains,28.87,46.83,1352.05,Storage Issues,Composted
+154,2025-04-18,Pune,Household,Vegetables,6.64,29.95,198.87,Overproduction,Landfill
+796,2025-04-18,Mumbai,Household,Bakery,11.51,101.48,1168.0,Expired,Landfill
+271,2025-04-18,Dhule,Household,Prepared Meals,2.7,149.19,402.81,Damaged,Donated
+419,2025-04-19,Pune,Household,Bakery,24.23,101.57,2461.11,Expired,Animal Feed
+638,2025-04-19,Pune,Cafeteria,Fruits,31.17,60.7,1892.12,Overproduction,Donated
+263,2025-04-20,Pune,Supermarket,Prepared Meals,26.37,130.71,3446.73,Demand Forecast Error,Composted
+442,2025-04-20,Pune,Restaurant,Prepared Meals,7.1,109.8,779.56,Expired,Composted
+353,2025-04-20,Pune,Cafeteria,Dairy,5.02,61.87,310.59,Overproduction,Landfill
+971,2025-04-20,Dhule,Restaurant,Fruits,7.92,68.08,539.19,Overproduction,Landfill
+928,2025-04-20,Nagpur,Restaurant,Vegetables,15.14,34.71,525.48,Damaged,Donated
+190,2025-04-21,Pune,Restaurant,Vegetables,6.73,33.39,224.72,Damaged,Donated
+802,2025-04-21,Pune,Cafeteria,Bakery,28.48,106.12,3022.17,Demand Forecast Error,Animal Feed
+307,2025-04-21,Pune,Cafeteria,Vegetables,2.12,37.75,80.04,Overproduction,Landfill
+136,2025-04-21,Nashik,Restaurant,Prepared Meals,2.73,119.63,326.6,Expired,Composted
+952,2025-04-22,Dhule,Cafeteria,Fruits,4.67,53.81,251.3,Demand Forecast Error,Donated
+1105,2025-04-22,Nagpur,Supermarket,Vegetables,25.2,40.26,1014.44,Expired,Animal Feed
+226,2025-04-22,Nagpur,Supermarket,Bakery,7.91,76.11,602.01,Overproduction,Composted
+1155,2025-04-22,Mumbai,Supermarket,Fruits,3.22,58.01,186.8,Storage Issues,Landfill
+1186,2025-04-23,Nagpur,Restaurant,Grains,10.38,40.84,423.89,Expired,Composted
+239,2025-04-23,Pune,Hotel,Fruits,9.15,52.14,477.1,Overproduction,Landfill
+1060,2025-04-24,Nagpur,Supermarket,Bakery,6.18,104.12,643.45,Damaged,Donated
+333,2025-04-24,Pune,Household,Fruits,28.11,65.36,1837.16,Demand Forecast Error,Landfill
+526,2025-04-24,Mumbai,Household,Vegetables,6.9,32.5,224.28,Storage Issues,Composted
+400,2025-04-24,Mumbai,Cafeteria,Dairy,8.71,52.97,461.41,Overproduction,Donated
+88,2025-04-25,Mumbai,Restaurant,Meat,12.79,248.72,3181.16,Demand Forecast Error,Donated
+1014,2025-04-25,Pune,Restaurant,Fruits,6.91,57.24,395.53,Expired,Landfill
+447,2025-04-25,Nashik,Restaurant,Dairy,3.05,65.49,199.75,Expired,Landfill
+1034,2025-04-25,Mumbai,Cafeteria,Prepared Meals,4.4,149.98,659.91,Overproduction,Landfill
+749,2025-04-25,Pune,Supermarket,Fruits,6.55,64.39,421.76,Overproduction,Donated
+748,2025-04-25,Nagpur,Restaurant,Fruits,24.31,47.65,1158.3,Overproduction,Landfill
+1177,2025-04-26,Mumbai,Cafeteria,Prepared Meals,25.88,162.08,4194.76,Expired,Composted
+968,2025-04-26,Pune,Cafeteria,Bakery,16.97,102.94,1746.91,Demand Forecast Error,Composted
+799,2025-04-26,Pune,Household,Vegetables,4.56,35.53,162.02,Overproduction,Donated
+368,2025-04-26,Mumbai,Supermarket,Dairy,16.03,87.14,1396.82,Storage Issues,Landfill
+988,2025-04-26,Mumbai,Hotel,Vegetables,14.96,39.73,594.36,Demand Forecast Error,Landfill
+309,2025-04-26,Mumbai,Supermarket,Dairy,13.02,82.28,1071.34,Demand Forecast Error,Animal Feed
+338,2025-04-26,Nagpur,Cafeteria,Bakery,20.73,98.44,2040.68,Overproduction,Landfill
+525,2025-04-27,Mumbai,Restaurant,Fruits,8.64,49.13,424.51,Demand Forecast Error,Donated
+554,2025-04-27,Mumbai,Hotel,Bakery,3.9,66.94,261.07,Demand Forecast Error,Composted
+403,2025-04-27,Mumbai,Household,Bakery,5.13,81.36,417.4,Storage Issues,Animal Feed
+321,2025-04-28,Pune,Restaurant,Bakery,8.81,76.58,674.66,Expired,Composted
+167,2025-04-28,Pune,Cafeteria,Dairy,13.93,76.37,1063.82,Demand Forecast Error,Landfill
+607,2025-04-28,Pune,Hotel,Vegetables,18.34,43.82,803.72,Expired,Animal Feed
+595,2025-04-28,Pune,Hotel,Grains,7.14,44.85,320.2,Demand Forecast Error,Composted
+66,2025-04-29,Mumbai,Household,Prepared Meals,4.69,126.19,591.81,Expired,Landfill
+1095,2025-04-30,Pune,Household,Prepared Meals,14.24,114.27,1627.26,Storage Issues,Composted
+632,2025-04-30,Dhule,Cafeteria,Vegetables,8.54,29.03,247.92,Demand Forecast Error,Donated
+646,2025-04-30,Nashik,Hotel,Dairy,5.98,82.8,495.16,Overproduction,Animal Feed
+77,2025-05-01,Pune,Restaurant,Grains,13.53,53.36,722.02,Overproduction,Donated
+1145,2025-05-01,Mumbai,Supermarket,Prepared Meals,3.9,165.14,644.04,Overproduction,Composted
+254,2025-05-01,Mumbai,Household,Grains,12.28,55.67,683.65,Demand Forecast Error,Animal Feed
+487,2025-05-02,Nashik,Household,Prepared Meals,7.96,161.08,1282.19,Overproduction,Composted
+1030,2025-05-02,Nagpur,Cafeteria,Fruits,6.1,54.07,329.82,Damaged,Donated
+294,2025-05-02,Mumbai,Restaurant,Bakery,12.69,86.06,1092.1,Demand Forecast Error,Donated
+738,2025-05-02,Nashik,Supermarket,Vegetables,13.24,41.06,543.63,Expired,Composted
+1069,2025-05-02,Nagpur,Household,Bakery,6.0,94.37,566.21,Storage Issues,Landfill
+371,2025-05-03,Nagpur,Supermarket,Dairy,3.42,60.58,207.19,Demand Forecast Error,Composted
+169,2025-05-03,Pune,Supermarket,Bakery,16.91,86.84,1468.48,Storage Issues,Donated
+199,2025-05-04,Pune,Household,Prepared Meals,3.24,121.74,394.44,Storage Issues,Animal Feed
+1176,2025-05-04,Mumbai,Cafeteria,Vegetables,10.06,40.09,403.27,Storage Issues,Donated
+627,2025-05-04,Nagpur,Restaurant,Vegetables,10.69,37.3,398.79,Damaged,Donated
+1142,2025-05-04,Mumbai,Restaurant,Dairy,15.34,71.11,1090.84,Overproduction,Composted
+1160,2025-05-05,Pune,Household,Meat,4.52,234.94,1061.94,Demand Forecast Error,Landfill
+991,2025-05-06,Dhule,Household,Dairy,16.39,72.84,1193.8,Overproduction,Landfill
+197,2025-05-06,Mumbai,Supermarket,Bakery,4.92,73.8,363.11,Damaged,Composted
+139,2025-05-07,Nashik,Restaurant,Fruits,2.84,53.57,152.14,Storage Issues,Donated
+268,2025-05-07,Nashik,Household,Prepared Meals,12.75,180.06,2295.72,Expired,Landfill
+979,2025-05-09,Mumbai,Restaurant,Meat,5.67,168.74,956.76,Overproduction,Donated
+44,2025-05-10,Mumbai,Household,Dairy,33.12,71.53,2368.91,Overproduction,Landfill
+521,2025-05-11,Mumbai,Restaurant,Prepared Meals,9.92,158.13,1568.6,Overproduction,Donated
+998,2025-05-12,Mumbai,Supermarket,Dairy,16.21,73.71,1194.92,Overproduction,Animal Feed
+765,2025-05-12,Pune,Hotel,Vegetables,9.12,45.36,413.67,Expired,Animal Feed
+301,2025-05-13,Dhule,Cafeteria,Vegetables,19.62,37.35,732.72,Overproduction,Composted
+194,2025-05-13,Nashik,Restaurant,Bakery,6.1,79.5,484.96,Storage Issues,Donated
+746,2025-05-13,Nashik,Supermarket,Vegetables,5.17,37.33,193.0,Damaged,Donated
+53,2025-05-13,Mumbai,Supermarket,Prepared Meals,17.31,153.26,2652.96,Demand Forecast Error,Composted
+63,2025-05-14,Pune,Household,Dairy,12.82,68.82,882.3,Demand Forecast Error,Landfill
+630,2025-05-14,Pune,Cafeteria,Bakery,13.72,76.24,1045.97,Demand Forecast Error,Donated
+201,2025-05-14,Nashik,Household,Prepared Meals,6.82,111.56,760.85,Storage Issues,Landfill
+1138,2025-05-14,Nagpur,Restaurant,Dairy,25.73,62.94,1619.41,Storage Issues,Landfill
+1052,2025-05-14,Mumbai,Supermarket,Dairy,7.05,61.58,434.12,Expired,Landfill
+393,2025-05-15,Dhule,Cafeteria,Prepared Meals,4.37,114.63,500.93,Storage Issues,Composted
+628,2025-05-15,Nashik,Cafeteria,Vegetables,9.29,29.85,277.35,Damaged,Donated
+1151,2025-05-16,Pune,Restaurant,Prepared Meals,8.21,159.01,1305.46,Demand Forecast Error,Donated
+1044,2025-05-16,Dhule,Restaurant,Dairy,10.08,72.11,726.92,Overproduction,Donated
+332,2025-05-16,Pune,Cafeteria,Fruits,13.73,56.94,781.77,Demand Forecast Error,Donated
+22,2025-05-16,Nashik,Supermarket,Vegetables,2.06,42.12,86.77,Damaged,Donated
+909,2025-05-16,Mumbai,Restaurant,Dairy,27.18,77.53,2107.27,Overproduction,Landfill
+68,2025-05-16,Pune,Restaurant,Meat,11.3,234.93,2654.72,Storage Issues,Composted
+576,2025-05-17,Pune,Restaurant,Prepared Meals,5.83,153.2,893.15,Damaged,Landfill
+374,2025-05-17,Pune,Restaurant,Grains,1.73,49.24,85.19,Overproduction,Composted
+498,2025-05-17,Nashik,Restaurant,Prepared Meals,4.63,117.74,545.14,Overproduction,Landfill
+770,2025-05-18,Mumbai,Household,Fruits,12.86,60.85,782.51,Expired,Composted
+913,2025-05-18,Nagpur,Restaurant,Vegetables,14.33,26.42,378.57,Storage Issues,Composted
+379,2025-05-19,Mumbai,Restaurant,Vegetables,17.45,38.96,679.82,Overproduction,Composted
+634,2025-05-19,Pune,Supermarket,Prepared Meals,9.45,180.76,1708.18,Expired,Composted
+758,2025-05-20,Pune,Restaurant,Vegetables,14.86,28.11,417.69,Damaged,Animal Feed
+188,2025-05-20,Nagpur,Cafeteria,Fruits,17.3,70.09,1212.62,Storage Issues,Landfill
+1017,2025-05-21,Pune,Supermarket,Bakery,8.01,106.36,851.96,Overproduction,Landfill
+1159,2025-05-21,Mumbai,Restaurant,Grains,17.46,49.79,869.39,Expired,Landfill
+614,2025-05-21,Nagpur,Hotel,Fruits,16.04,64.14,1028.88,Overproduction,Donated
+94,2025-05-22,Dhule,Restaurant,Fruits,5.76,43.71,251.8,Storage Issues,Animal Feed
+1066,2025-05-22,Nashik,Restaurant,Grains,9.97,40.33,402.11,Demand Forecast Error,Animal Feed
+809,2025-05-23,Dhule,Cafeteria,Grains,4.55,38.14,173.53,Overproduction,Donated
+1173,2025-05-23,Dhule,Restaurant,Vegetables,16.27,37.87,616.14,Expired,Landfill
+1094,2025-05-24,Pune,Hotel,Prepared Meals,18.2,174.99,3184.87,Expired,Composted
+552,2025-05-24,Mumbai,Household,Grains,14.3,48.64,695.49,Overproduction,Donated
+440,2025-05-26,Mumbai,Hotel,Bakery,8.67,75.72,656.52,Expired,Landfill
+1168,2025-05-26,Pune,Supermarket,Bakery,21.15,72.43,1531.95,Overproduction,Donated
+27,2025-05-27,Pune,Supermarket,Prepared Meals,6.51,147.96,963.24,Damaged,Composted
+957,2025-05-27,Dhule,Household,Meat,4.52,252.87,1142.98,Damaged,Donated
+585,2025-05-28,Nagpur,Restaurant,Dairy,2.91,86.35,251.26,Expired,Composted
+942,2025-05-28,Pune,Household,Dairy,8.53,74.59,636.28,Overproduction,Donated
+164,2025-05-29,Nashik,Restaurant,Bakery,11.05,89.85,992.86,Expired,Landfill
+687,2025-05-29,Pune,Cafeteria,Fruits,14.19,49.25,698.79,Damaged,Landfill
+1131,2025-05-29,Nashik,Hotel,Meat,25.01,186.4,4661.83,Overproduction,Donated
+65,2025-05-30,Pune,Hotel,Fruits,20.24,42.3,856.07,Overproduction,Donated
+144,2025-05-30,Pune,Restaurant,Bakery,8.03,99.88,802.03,Damaged,Landfill
+163,2025-05-30,Pune,Hotel,Bakery,4.52,90.6,409.52,Overproduction,Donated
+373,2025-05-30,Nagpur,Supermarket,Bakery,2.58,71.52,184.51,Demand Forecast Error,Landfill
+962,2025-05-30,Pune,Household,Vegetables,18.74,28.91,541.73,Damaged,Animal Feed
+907,2025-05-31,Nagpur,Household,Prepared Meals,10.19,174.78,1780.97,Storage Issues,Donated
+496,2025-05-31,Nagpur,Restaurant,Fruits,10.53,70.12,738.41,Overproduction,Composted
+960,2025-05-31,Pune,Supermarket,Grains,16.08,52.11,837.96,Expired,Composted
+572,2025-06-01,Pune,Supermarket,Prepared Meals,31.93,133.79,4271.81,Storage Issues,Donated
+1191,2025-06-01,Pune,Cafeteria,Prepared Meals,2.28,149.76,341.44,Demand Forecast Error,Animal Feed
+1043,2025-06-01,Pune,Supermarket,Vegetables,5.51,34.48,189.97,Demand Forecast Error,Composted
+248,2025-06-01,Nagpur,Hotel,Prepared Meals,2.36,133.52,315.1,Storage Issues,Composted
+275,2025-06-02,Nashik,Supermarket,Prepared Meals,6.28,174.73,1097.29,Storage Issues,Composted
+624,2025-06-02,Nagpur,Restaurant,Prepared Meals,16.39,175.34,2873.87,Demand Forecast Error,Donated
+972,2025-06-02,Pune,Cafeteria,Vegetables,7.91,37.36,295.49,Storage Issues,Donated
+425,2025-06-02,Pune,Household,Prepared Meals,12.6,162.42,2046.46,Expired,Landfill
+732,2025-06-02,Nagpur,Hotel,Vegetables,15.65,40.46,633.24,Expired,Composted
+165,2025-06-02,Mumbai,Cafeteria,Grains,8.6,34.12,293.44,Expired,Animal Feed
+1079,2025-06-02,Pune,Supermarket,Grains,28.51,46.32,1320.45,Overproduction,Donated
+464,2025-06-02,Pune,Restaurant,Vegetables,6.76,45.46,307.29,Overproduction,Composted
+929,2025-06-02,Pune,Supermarket,Bakery,20.95,81.1,1699.05,Demand Forecast Error,Donated
+1185,2025-06-03,Nagpur,Restaurant,Dairy,8.07,72.03,581.26,Overproduction,Donated
+1059,2025-06-04,Pune,Cafeteria,Fruits,18.74,47.18,884.2,Expired,Composted
+777,2025-06-04,Nashik,Cafeteria,Prepared Meals,7.29,122.23,891.04,Expired,Landfill
+500,2025-06-05,Nagpur,Cafeteria,Dairy,12.07,69.8,842.46,Demand Forecast Error,Donated
+954,2025-06-06,Nashik,Restaurant,Fruits,11.29,65.72,741.98,Expired,Composted
+547,2025-06-06,Mumbai,Household,Prepared Meals,12.72,118.37,1505.68,Demand Forecast Error,Animal Feed
+473,2025-06-07,Mumbai,Cafeteria,Fruits,5.49,50.61,277.85,Overproduction,Animal Feed
+795,2025-06-07,Mumbai,Supermarket,Grains,2.5,51.85,129.62,Overproduction,Composted
+238,2025-06-07,Pune,Restaurant,Meat,4.94,279.64,1381.44,Demand Forecast Error,Donated
+1153,2025-06-07,Mumbai,Restaurant,Grains,15.68,47.46,744.22,Demand Forecast Error,Landfill
+994,2025-06-07,Pune,Household,Fruits,32.04,64.29,2059.96,Overproduction,Donated
+435,2025-06-08,Pune,Cafeteria,Fruits,6.0,55.74,334.42,Storage Issues,Donated
+91,2025-06-08,Nagpur,Restaurant,Dairy,23.14,82.43,1907.42,Demand Forecast Error,Composted
+407,2025-06-08,Mumbai,Cafeteria,Meat,32.88,216.67,7124.07,Damaged,Composted
+633,2025-06-08,Mumbai,Hotel,Dairy,17.11,77.38,1323.94,Storage Issues,Composted
+1100,2025-06-08,Nagpur,Supermarket,Prepared Meals,6.58,177.54,1168.21,Expired,Landfill
+354,2025-06-08,Pune,Cafeteria,Dairy,16.89,89.75,1515.89,Overproduction,Composted
+621,2025-06-08,Mumbai,Restaurant,Bakery,12.74,71.15,906.43,Demand Forecast Error,Animal Feed
+5,2025-06-08,Pune,Cafeteria,Meat,6.09,262.55,1598.95,Overproduction,Donated
+155,2025-06-08,Pune,Household,Prepared Meals,9.46,153.83,1455.25,Damaged,Animal Feed
+756,2025-06-09,Pune,Cafeteria,Bakery,11.95,104.78,1252.11,Storage Issues,Donated
+1039,2025-06-09,Pune,Supermarket,Dairy,9.38,58.66,550.25,Overproduction,Animal Feed
+82,2025-06-09,Pune,Hotel,Dairy,6.99,52.83,369.25,Expired,Landfill
+140,2025-06-09,Pune,Restaurant,Fruits,6.96,61.34,426.9,Demand Forecast Error,Animal Feed
+121,2025-06-10,Pune,Supermarket,Vegetables,1.69,38.13,64.43,Demand Forecast Error,Composted
+298,2025-06-10,Mumbai,Supermarket,Dairy,6.06,87.5,530.26,Expired,Composted
+4,2025-06-10,Nashik,Cafeteria,Prepared Meals,14.19,160.1,2271.87,Expired,Landfill
+30,2025-06-11,Pune,Supermarket,Prepared Meals,3.38,109.53,370.2,Demand Forecast Error,Composted
+285,2025-06-11,Pune,Cafeteria,Dairy,4.75,80.36,381.69,Overproduction,Composted
+935,2025-06-11,Mumbai,Restaurant,Bakery,3.02,77.74,234.78,Expired,Composted
+800,2025-06-11,Pune,Household,Fruits,24.71,58.57,1447.17,Overproduction,Composted
+186,2025-06-12,Pune,Household,Fruits,5.29,53.88,285.03,Demand Forecast Error,Donated
+869,2025-06-12,Mumbai,Hotel,Prepared Meals,1.96,113.54,222.54,Overproduction,Donated
+47,2025-06-12,Mumbai,Supermarket,Bakery,5.18,92.08,476.97,Expired,Landfill
+689,2025-06-12,Mumbai,Restaurant,Fruits,4.63,42.36,196.15,Storage Issues,Animal Feed
+923,2025-06-12,Pune,Supermarket,Grains,8.26,47.47,392.13,Damaged,Composted
+267,2025-06-13,Pune,Supermarket,Grains,16.89,41.4,699.2,Storage Issues,Donated
+1092,2025-06-13,Nashik,Household,Grains,9.02,54.76,493.9,Demand Forecast Error,Donated
+219,2025-06-13,Pune,Hotel,Vegetables,2.88,27.46,79.09,Overproduction,Animal Feed
+883,2025-06-13,Nashik,Restaurant,Vegetables,15.0,36.85,552.79,Storage Issues,Donated
+1184,2025-06-13,Mumbai,Hotel,Bakery,21.7,76.68,1664.04,Overproduction,Landfill
+31,2025-06-14,Nashik,Supermarket,Meat,3.33,272.98,909.02,Overproduction,Donated
+214,2025-06-14,Mumbai,Supermarket,Vegetables,10.35,35.88,371.32,Expired,Composted
+20,2025-06-14,Pune,Hotel,Bakery,8.46,105.25,890.42,Overproduction,Donated
+1057,2025-06-14,Pune,Cafeteria,Dairy,9.41,82.11,772.66,Demand Forecast Error,Composted
+792,2025-06-15,Pune,Household,Grains,6.53,48.68,317.87,Overproduction,Donated
+833,2025-06-15,Pune,Household,Bakery,19.73,105.78,2086.95,Damaged,Composted
+506,2025-06-15,Mumbai,Supermarket,Prepared Meals,18.92,120.15,2273.3,Damaged,Landfill
+871,2025-06-16,Pune,Hotel,Meat,7.41,212.34,1573.47,Expired,Composted
+205,2025-06-16,Dhule,Restaurant,Bakery,4.5,87.95,395.77,Overproduction,Composted
+537,2025-06-16,Pune,Household,Vegetables,4.91,39.82,195.5,Demand Forecast Error,Landfill
+222,2025-06-16,Nagpur,Restaurant,Vegetables,15.39,41.69,641.53,Storage Issues,Donated
+114,2025-06-17,Mumbai,Hotel,Grains,18.95,43.28,820.21,Demand Forecast Error,Animal Feed
+798,2025-06-17,Nashik,Supermarket,Grains,7.47,49.91,372.86,Expired,Composted
+905,2025-06-17,Pune,Cafeteria,Prepared Meals,14.35,107.82,1547.23,Damaged,Donated
+335,2025-06-17,Pune,Supermarket,Prepared Meals,4.58,161.59,740.09,Storage Issues,Composted
+916,2025-06-17,Pune,Restaurant,Dairy,13.27,53.58,711.01,Damaged,Landfill
+612,2025-06-18,Pune,Household,Grains,13.61,39.68,539.99,Overproduction,Composted
+176,2025-06-18,Pune,Restaurant,Grains,9.88,49.5,489.01,Expired,Landfill
+73,2025-06-18,Nagpur,Household,Meat,11.43,176.89,2021.88,Storage Issues,Donated
+939,2025-06-18,Mumbai,Cafeteria,Prepared Meals,5.37,181.86,976.58,Overproduction,Landfill
+485,2025-06-18,Nashik,Restaurant,Meat,4.35,206.05,896.34,Storage Issues,Landfill
+647,2025-06-18,Pune,Restaurant,Vegetables,12.67,28.68,363.42,Demand Forecast Error,Landfill
+231,2025-06-19,Mumbai,Restaurant,Vegetables,12.51,27.48,343.74,Overproduction,Landfill
+277,2025-06-20,Mumbai,Household,Fruits,9.7,43.3,420.03,Damaged,Composted
+54,2025-06-20,Nashik,Cafeteria,Dairy,7.68,84.81,651.33,Demand Forecast Error,Landfill
+1075,2025-06-20,Pune,Restaurant,Prepared Meals,19.94,161.86,3227.55,Overproduction,Landfill
+474,2025-06-20,Pune,Household,Meat,4.07,246.89,1004.84,Storage Issues,Donated
+710,2025-06-20,Nashik,Hotel,Meat,6.75,266.68,1800.1,Demand Forecast Error,Landfill
+1102,2025-06-21,Mumbai,Household,Meat,3.99,199.03,794.12,Storage Issues,Composted
+124,2025-06-21,Mumbai,Supermarket,Meat,4.96,226.1,1121.46,Overproduction,Animal Feed
+367,2025-06-21,Nashik,Household,Meat,23.9,239.07,5713.67,Demand Forecast Error,Landfill
+70,2025-06-21,Mumbai,Household,Fruits,10.05,57.67,579.55,Storage Issues,Landfill
+109,2025-06-22,Pune,Cafeteria,Fruits,14.68,51.79,760.31,Storage Issues,Donated
+290,2025-06-22,Mumbai,Supermarket,Prepared Meals,5.42,179.46,972.7,Expired,Composted
+974,2025-06-23,Pune,Restaurant,Grains,33.31,33.81,1126.34,Overproduction,Animal Feed
+709,2025-06-23,Mumbai,Hotel,Bakery,10.35,77.69,804.11,Storage Issues,Donated
+944,2025-06-23,Mumbai,Cafeteria,Dairy,7.39,90.45,668.4,Storage Issues,Donated
+519,2025-06-23,Mumbai,Supermarket,Dairy,11.75,62.47,733.97,Expired,Landfill
+76,2025-06-23,Nagpur,Cafeteria,Fruits,8.12,59.3,481.55,Overproduction,Composted
+622,2025-06-24,Pune,Restaurant,Dairy,12.07,57.61,695.35,Storage Issues,Donated
+768,2025-06-24,Pune,Restaurant,Bakery,15.13,107.18,1621.6,Demand Forecast Error,Composted
+973,2025-06-24,Mumbai,Household,Vegetables,5.33,28.49,151.85,Expired,Animal Feed
+785,2025-06-24,Mumbai,Restaurant,Meat,1.85,242.71,449.02,Storage Issues,Landfill
+644,2025-06-25,Pune,Hotel,Bakery,7.83,84.9,664.78,Overproduction,Donated
+1101,2025-06-25,Pune,Supermarket,Grains,10.56,40.05,422.97,Damaged,Donated
+276,2025-06-26,Nagpur,Hotel,Grains,6.24,47.7,297.62,Overproduction,Composted
+1146,2025-06-26,Pune,Supermarket,Vegetables,32.39,32.78,1061.87,Storage Issues,Donated
+1031,2025-06-27,Mumbai,Restaurant,Vegetables,3.87,34.11,132.01,Damaged,Donated
+282,2025-06-27,Pune,Restaurant,Vegetables,7.09,37.73,267.54,Expired,Composted
+729,2025-06-28,Nashik,Cafeteria,Dairy,9.4,62.54,587.89,Expired,Composted
+1116,2025-06-28,Pune,Restaurant,Prepared Meals,11.88,172.27,2046.57,Demand Forecast Error,Landfill
+651,2025-06-28,Pune,Cafeteria,Bakery,3.1,82.57,255.96,Expired,Landfill
+444,2025-06-28,Pune,Restaurant,Prepared Meals,19.84,108.45,2151.59,Overproduction,Composted
+284,2025-06-29,Pune,Restaurant,Vegetables,10.32,41.15,424.64,Storage Issues,Composted
+235,2025-06-29,Pune,Restaurant,Prepared Meals,13.69,176.32,2413.87,Overproduction,Donated
+718,2025-06-29,Nagpur,Restaurant,Bakery,5.34,80.14,427.93,Overproduction,Landfill
+563,2025-06-29,Nagpur,Supermarket,Grains,5.76,50.07,288.39,Expired,Landfill
+203,2025-06-30,Nagpur,Household,Grains,16.4,46.83,768.0,Demand Forecast Error,Donated
+1018,2025-06-30,Mumbai,Hotel,Vegetables,16.26,44.98,731.35,Expired,Landfill
+185,2025-06-30,Pune,Hotel,Meat,7.84,191.82,1503.9,Damaged,Composted
+1120,2025-06-30,Mumbai,Cafeteria,Grains,8.24,41.04,338.19,Storage Issues,Composted
+252,2025-06-30,Mumbai,Restaurant,Dairy,12.54,80.99,1015.55,Damaged,Composted
+55,2025-07-01,Mumbai,Household,Grains,12.04,52.06,626.83,Demand Forecast Error,Donated
+183,2025-07-01,Mumbai,Household,Fruits,6.22,59.44,369.7,Demand Forecast Error,Donated
+1162,2025-07-02,Pune,Household,Dairy,22.55,62.24,1403.58,Expired,Landfill
+453,2025-07-02,Pune,Supermarket,Dairy,7.68,83.55,641.68,Overproduction,Donated
+405,2025-07-02,Nagpur,Supermarket,Vegetables,12.1,40.1,485.26,Demand Forecast Error,Donated
+406,2025-07-02,Nagpur,Hotel,Fruits,10.01,69.91,699.78,Overproduction,Composted
+21,2025-07-02,Pune,Household,Prepared Meals,7.47,150.72,1125.89,Expired,Composted
+180,2025-07-02,Mumbai,Restaurant,Grains,8.12,58.27,473.13,Expired,Composted
+1091,2025-07-03,Pune,Restaurant,Prepared Meals,14.0,174.52,2443.24,Expired,Composted
+1053,2025-07-03,Mumbai,Cafeteria,Dairy,16.91,63.04,1065.96,Expired,Composted
+667,2025-07-03,Pune,Cafeteria,Dairy,17.87,63.16,1128.61,Damaged,Composted
+1008,2025-07-03,Pune,Cafeteria,Dairy,8.15,72.2,588.43,Storage Issues,Donated
+629,2025-07-04,Mumbai,Hotel,Meat,3.85,209.57,806.86,Overproduction,Composted
+556,2025-07-04,Nagpur,Cafeteria,Bakery,6.93,97.2,673.62,Demand Forecast Error,Donated
+420,2025-07-04,Nagpur,Supermarket,Fruits,15.33,66.63,1021.38,Storage Issues,Donated
+159,2025-07-04,Nagpur,Household,Bakery,21.08,94.52,1992.54,Overproduction,Animal Feed
+1152,2025-07-04,Mumbai,Cafeteria,Dairy,3.58,62.15,222.5,Overproduction,Composted
+876,2025-07-04,Pune,Supermarket,Vegetables,9.6,42.09,404.02,Expired,Composted
+115,2025-07-04,Mumbai,Restaurant,Prepared Meals,14.28,135.41,1933.65,Demand Forecast Error,Composted
+445,2025-07-05,Nagpur,Supermarket,Bakery,14.44,93.74,1353.55,Storage Issues,Composted
+1051,2025-07-05,Dhule,Supermarket,Dairy,13.96,68.9,961.85,Storage Issues,Donated
+897,2025-07-05,Pune,Cafeteria,Grains,21.61,54.89,1186.23,Expired,Composted
+940,2025-07-05,Pune,Hotel,Fruits,10.68,71.03,758.62,Overproduction,Landfill
+17,2025-07-07,Dhule,Cafeteria,Prepared Meals,22.83,107.78,2460.54,Demand Forecast Error,Donated
+344,2025-07-07,Pune,Cafeteria,Fruits,15.62,55.0,859.06,Expired,Landfill
+1000,2025-07-07,Pune,Cafeteria,Dairy,11.41,90.67,1034.57,Expired,Composted
+608,2025-07-07,Pune,Supermarket,Vegetables,24.44,33.14,809.88,Expired,Landfill
+803,2025-07-08,Pune,Supermarket,Meat,8.11,280.29,2273.13,Overproduction,Donated
+717,2025-07-08,Nashik,Restaurant,Vegetables,15.28,34.45,526.35,Storage Issues,Landfill
+549,2025-07-08,Pune,Restaurant,Vegetables,9.82,36.15,354.99,Storage Issues,Animal Feed
+1165,2025-07-08,Mumbai,Restaurant,Bakery,0.89,100.7,89.62,Damaged,Landfill
+1010,2025-07-09,Mumbai,Restaurant,Fruits,8.09,46.51,376.26,Demand Forecast Error,Animal Feed
+1015,2025-07-09,Mumbai,Restaurant,Grains,31.22,40.32,1258.72,Demand Forecast Error,Composted
+366,2025-07-09,Pune,Restaurant,Vegetables,6.97,31.08,216.65,Overproduction,Composted
+701,2025-07-09,Nagpur,Restaurant,Dairy,4.59,87.04,399.51,Demand Forecast Error,Landfill
+296,2025-07-10,Dhule,Supermarket,Grains,25.77,47.36,1220.56,Overproduction,Composted
+893,2025-07-10,Mumbai,Household,Prepared Meals,11.1,157.6,1749.33,Overproduction,Landfill
+712,2025-07-10,Nashik,Supermarket,Meat,12.86,264.56,3402.21,Expired,Composted
+449,2025-07-10,Pune,Supermarket,Grains,6.85,57.46,393.59,Demand Forecast Error,Composted
+679,2025-07-10,Pune,Supermarket,Grains,20.23,47.28,956.55,Overproduction,Composted
+578,2025-07-11,Pune,Hotel,Fruits,10.83,66.86,724.06,Overproduction,Donated
+1195,2025-07-11,Pune,Hotel,Grains,7.69,38.62,297.01,Storage Issues,Animal Feed
+1074,2025-07-11,Pune,Restaurant,Bakery,4.39,82.29,361.27,Demand Forecast Error,Donated
+997,2025-07-12,Pune,Hotel,Dairy,4.25,57.98,246.42,Overproduction,Landfill
+11,2025-07-12,Pune,Restaurant,Vegetables,15.92,36.07,574.2,Overproduction,Landfill
+507,2025-07-13,Mumbai,Supermarket,Bakery,10.09,88.74,895.39,Expired,Composted
+488,2025-07-13,Nashik,Cafeteria,Prepared Meals,1.55,151.27,234.47,Overproduction,Donated
+995,2025-07-13,Pune,Household,Grains,5.31,53.39,283.48,Demand Forecast Error,Donated
+1147,2025-07-13,Pune,Supermarket,Prepared Meals,2.86,177.77,508.43,Storage Issues,Donated
+1164,2025-07-13,Pune,Hotel,Bakery,9.59,73.42,704.1,Expired,Landfill
+656,2025-07-14,Pune,Hotel,Grains,2.23,57.78,128.85,Overproduction,Donated
+747,2025-07-14,Pune,Household,Fruits,12.74,59.07,752.58,Overproduction,Composted
+351,2025-07-14,Pune,Cafeteria,Vegetables,14.38,26.36,379.0,Storage Issues,Donated
+648,2025-07-15,Pune,Supermarket,Dairy,20.05,67.69,1357.2,Demand Forecast Error,Composted
+561,2025-07-15,Nashik,Household,Bakery,15.86,88.24,1399.44,Storage Issues,Animal Feed
+606,2025-07-15,Pune,Restaurant,Bakery,5.52,93.15,514.2,Expired,Animal Feed
+931,2025-07-16,Mumbai,Restaurant,Fruits,18.99,66.09,1255.07,Expired,Composted
+1140,2025-07-16,Nagpur,Restaurant,Prepared Meals,10.72,166.92,1789.4,Overproduction,Landfill
+927,2025-07-17,Mumbai,Cafeteria,Fruits,2.06,59.94,123.48,Expired,Composted
+289,2025-07-17,Pune,Cafeteria,Dairy,16.39,75.42,1236.18,Expired,Landfill
+877,2025-07-17,Pune,Supermarket,Fruits,6.39,45.16,288.57,Damaged,Landfill
+539,2025-07-17,Pune,Hotel,Bakery,18.64,81.25,1514.47,Expired,Composted
+305,2025-07-18,Nashik,Hotel,Meat,19.32,230.08,4445.13,Storage Issues,Landfill
+789,2025-07-18,Pune,Supermarket,Grains,18.49,39.69,733.84,Expired,Composted
+917,2025-07-18,Mumbai,Supermarket,Bakery,8.27,64.6,534.22,Demand Forecast Error,Donated
+295,2025-07-18,Mumbai,Household,Prepared Meals,4.77,127.19,606.71,Demand Forecast Error,Animal Feed
+807,2025-07-18,Mumbai,Hotel,Meat,8.06,259.54,2091.88,Storage Issues,Donated
+229,2025-07-19,Mumbai,Hotel,Grains,5.88,49.15,289.02,Expired,Composted
+983,2025-07-19,Mumbai,Hotel,Fruits,8.33,62.25,518.55,Damaged,Donated
+29,2025-07-19,Mumbai,Household,Vegetables,13.31,34.93,464.96,Expired,Landfill
+57,2025-07-19,Mumbai,Restaurant,Grains,10.19,49.22,501.59,Demand Forecast Error,Composted
+331,2025-07-19,Dhule,Restaurant,Fruits,17.09,68.69,1173.83,Overproduction,Composted
+879,2025-07-20,Pune,Cafeteria,Vegetables,23.52,44.47,1045.96,Overproduction,Animal Feed
+992,2025-07-20,Mumbai,Restaurant,Bakery,10.39,65.65,682.09,Storage Issues,Composted
+655,2025-07-21,Pune,Hotel,Bakery,14.43,104.39,1506.39,Demand Forecast Error,Donated
+762,2025-07-21,Pune,Cafeteria,Fruits,17.65,56.27,993.1,Storage Issues,Composted
+34,2025-07-22,Pune,Restaurant,Fruits,13.71,49.7,681.43,Storage Issues,Composted
+330,2025-07-22,Pune,Restaurant,Prepared Meals,4.34,124.84,541.8,Demand Forecast Error,Landfill
+456,2025-07-22,Nashik,Supermarket,Prepared Meals,5.84,158.13,923.49,Demand Forecast Error,Donated
+755,2025-07-22,Mumbai,Supermarket,Grains,8.61,38.85,334.51,Storage Issues,Donated
+132,2025-07-22,Nagpur,Hotel,Bakery,7.53,90.95,684.85,Demand Forecast Error,Donated
+1084,2025-07-22,Pune,Supermarket,Dairy,4.1,74.94,307.24,Storage Issues,Animal Feed
+113,2025-07-22,Nashik,Household,Prepared Meals,4.8,144.76,694.86,Damaged,Animal Feed
+308,2025-07-22,Pune,Household,Bakery,15.72,90.27,1419.11,Expired,Landfill
+1003,2025-07-23,Nagpur,Restaurant,Prepared Meals,18.37,116.19,2134.45,Overproduction,Composted
+158,2025-07-23,Pune,Restaurant,Meat,8.75,282.26,2469.77,Storage Issues,Donated
+1129,2025-07-23,Nagpur,Supermarket,Bakery,12.7,97.08,1232.88,Demand Forecast Error,Animal Feed
+134,2025-07-24,Pune,Cafeteria,Fruits,13.24,58.05,768.64,Expired,Composted
+79,2025-07-26,Mumbai,Hotel,Bakery,2.28,91.73,209.15,Overproduction,Composted
+706,2025-07-26,Pune,Restaurant,Meat,15.7,259.81,4078.97,Expired,Landfill
+980,2025-07-26,Mumbai,Restaurant,Grains,9.19,56.4,518.28,Overproduction,Composted
+1189,2025-07-26,Pune,Restaurant,Grains,15.58,47.29,736.75,Overproduction,Landfill
+126,2025-07-26,Pune,Restaurant,Bakery,8.53,97.38,830.61,Demand Forecast Error,Composted
+131,2025-07-26,Mumbai,Hotel,Fruits,12.45,62.86,782.59,Overproduction,Composted
+1029,2025-07-26,Mumbai,Cafeteria,Dairy,1.65,53.72,88.64,Damaged,Landfill
+437,2025-07-27,Pune,Restaurant,Fruits,6.06,48.36,293.04,Overproduction,Animal Feed
+116,2025-07-27,Mumbai,Restaurant,Dairy,28.85,73.6,2123.24,Demand Forecast Error,Composted
+978,2025-07-28,Pune,Supermarket,Grains,16.74,42.98,719.49,Storage Issues,Composted
+570,2025-07-28,Pune,Supermarket,Bakery,7.86,74.13,582.67,Overproduction,Animal Feed
+708,2025-07-28,Nashik,Household,Prepared Meals,4.19,176.26,738.53,Damaged,Donated
+922,2025-07-28,Nagpur,Cafeteria,Vegetables,13.93,41.47,577.68,Overproduction,Composted
+288,2025-07-28,Mumbai,Supermarket,Bakery,17.29,105.37,1821.92,Overproduction,Donated
+129,2025-07-29,Nashik,Restaurant,Fruits,16.87,52.59,887.16,Storage Issues,Composted
+535,2025-07-30,Nashik,Supermarket,Meat,9.47,180.81,1712.28,Storage Issues,Donated
+930,2025-07-30,Nagpur,Household,Dairy,16.86,87.37,1473.07,Demand Forecast Error,Donated
+597,2025-07-31,Nagpur,Restaurant,Dairy,4.55,79.9,363.55,Storage Issues,Animal Feed
+228,2025-07-31,Pune,Supermarket,Dairy,18.41,76.69,1411.78,Overproduction,Donated
+677,2025-07-31,Pune,Restaurant,Dairy,9.79,57.59,563.78,Overproduction,Composted
+266,2025-08-01,Pune,Household,Grains,9.55,56.33,537.91,Storage Issues,Donated
+1161,2025-08-01,Mumbai,Cafeteria,Fruits,2.62,50.86,133.24,Demand Forecast Error,Landfill
+424,2025-08-01,Pune,Restaurant,Vegetables,15.48,40.82,631.85,Overproduction,Donated
+242,2025-08-02,Mumbai,Cafeteria,Prepared Meals,4.94,129.42,639.35,Damaged,Composted
+260,2025-08-03,Pune,Restaurant,Vegetables,7.18,41.48,297.8,Storage Issues,Donated
+985,2025-08-03,Pune,Restaurant,Vegetables,10.94,27.48,300.61,Damaged,Composted
+966,2025-08-03,Pune,Household,Vegetables,3.36,43.61,146.53,Demand Forecast Error,Donated
+1156,2025-08-03,Pune,Supermarket,Vegetables,16.8,38.94,654.23,Expired,Composted
+1118,2025-08-03,Nagpur,Household,Vegetables,18.63,39.85,742.47,Storage Issues,Landfill
+786,2025-08-03,Dhule,Supermarket,Bakery,9.88,81.02,800.48,Overproduction,Composted
+548,2025-08-04,Dhule,Household,Prepared Meals,11.49,153.0,1757.96,Storage Issues,Donated
+981,2025-08-04,Pune,Restaurant,Grains,14.75,41.85,617.25,Overproduction,Composted
+270,2025-08-04,Pune,Supermarket,Dairy,4.4,80.34,353.49,Demand Forecast Error,Donated
+698,2025-08-04,Pune,Restaurant,Dairy,9.95,77.75,773.63,Demand Forecast Error,Donated
+688,2025-08-05,Dhule,Cafeteria,Fruits,4.29,45.19,193.84,Storage Issues,Donated
+520,2025-08-05,Nashik,Household,Grains,4.79,44.55,213.4,Storage Issues,Donated
+915,2025-08-05,Pune,Household,Grains,10.24,56.09,574.39,Expired,Landfill
+468,2025-08-06,Pune,Supermarket,Prepared Meals,8.72,128.45,1120.12,Expired,Composted
+455,2025-08-06,Dhule,Household,Dairy,8.18,67.23,549.98,Demand Forecast Error,Animal Feed
+665,2025-08-07,Pune,Restaurant,Vegetables,14.67,44.88,658.46,Demand Forecast Error,Donated
+394,2025-08-07,Pune,Restaurant,Dairy,17.81,67.24,1197.52,Overproduction,Donated
+1188,2025-08-07,Pune,Hotel,Prepared Meals,41.13,159.15,6545.65,Expired,Animal Feed
+720,2025-08-07,Mumbai,Restaurant,Grains,13.3,43.13,573.61,Expired,Composted
+531,2025-08-07,Pune,Hotel,Meat,10.16,232.02,2357.3,Expired,Animal Feed
+967,2025-08-08,Mumbai,Supermarket,Bakery,10.45,66.04,690.09,Overproduction,Landfill
+1048,2025-08-08,Pune,Restaurant,Prepared Meals,27.13,156.29,4240.2,Overproduction,Donated
+494,2025-08-09,Mumbai,Supermarket,Dairy,16.91,81.15,1372.32,Damaged,Donated
+137,2025-08-09,Nagpur,Supermarket,Dairy,4.02,73.89,297.06,Overproduction,Donated
+625,2025-08-09,Mumbai,Household,Dairy,12.15,83.2,1010.88,Demand Forecast Error,Landfill
+193,2025-08-10,Mumbai,Supermarket,Fruits,11.49,45.47,522.45,Demand Forecast Error,Landfill
+850,2025-08-10,Pune,Household,Dairy,13.99,73.49,1028.12,Overproduction,Composted
+1181,2025-08-10,Nashik,Hotel,Dairy,9.69,55.19,534.79,Expired,Composted
+490,2025-08-10,Mumbai,Supermarket,Fruits,6.93,63.47,439.88,Demand Forecast Error,Donated
+269,2025-08-12,Dhule,Restaurant,Bakery,16.31,75.04,1223.89,Storage Issues,Composted
+956,2025-08-12,Mumbai,Cafeteria,Prepared Meals,17.07,157.73,2692.49,Damaged,Landfill
+767,2025-08-12,Mumbai,Restaurant,Dairy,40.07,75.58,3028.33,Expired,Composted
+896,2025-08-12,Mumbai,Restaurant,Vegetables,6.81,32.44,220.92,Overproduction,Donated
+953,2025-08-13,Dhule,Household,Fruits,11.45,53.45,611.98,Demand Forecast Error,Animal Feed
+1135,2025-08-13,Mumbai,Cafeteria,Grains,10.07,39.77,400.48,Demand Forecast Error,Donated
+672,2025-08-13,Mumbai,Household,Fruits,2.86,61.15,174.9,Demand Forecast Error,Donated
+601,2025-08-13,Pune,Hotel,Vegetables,13.51,36.77,496.81,Storage Issues,Donated
+702,2025-08-13,Pune,Cafeteria,Vegetables,8.2,42.1,345.22,Overproduction,Donated
+900,2025-08-13,Pune,Household,Prepared Meals,16.26,127.57,2074.33,Overproduction,Composted
+323,2025-08-13,Nashik,Restaurant,Vegetables,7.42,32.35,240.03,Expired,Composted
+987,2025-08-14,Pune,Cafeteria,Fruits,26.16,50.84,1330.06,Damaged,Animal Feed
+1200,2025-08-15,Pune,Restaurant,Vegetables,4.17,27.0,112.59,Demand Forecast Error,Animal Feed
+675,2025-08-15,Nagpur,Supermarket,Bakery,6.36,93.78,596.45,Overproduction,Donated
+343,2025-08-15,Pune,Cafeteria,Dairy,15.05,86.77,1305.91,Expired,Landfill
+825,2025-08-16,Nashik,Hotel,Fruits,13.28,49.25,653.98,Damaged,Landfill
+996,2025-08-17,Pune,Hotel,Prepared Meals,12.53,164.78,2064.73,Demand Forecast Error,Composted
+240,2025-08-17,Pune,Cafeteria,Vegetables,12.13,36.4,441.49,Overproduction,Donated
+245,2025-08-18,Pune,Household,Bakery,10.89,98.6,1073.7,Overproduction,Landfill
+1171,2025-08-18,Dhule,Supermarket,Vegetables,12.36,27.98,345.89,Expired,Composted
+599,2025-08-18,Dhule,Restaurant,Dairy,4.75,86.53,411.04,Demand Forecast Error,Donated
+85,2025-08-18,Nashik,Supermarket,Vegetables,20.19,38.01,767.41,Demand Forecast Error,Donated
+880,2025-08-18,Pune,Supermarket,Vegetables,18.07,33.63,607.76,Storage Issues,Donated
+40,2025-08-19,Mumbai,Cafeteria,Grains,10.39,49.17,510.87,Storage Issues,Composted
+1111,2025-08-19,Pune,Cafeteria,Prepared Meals,27.77,111.79,3104.38,Demand Forecast Error,Animal Feed
+192,2025-08-19,Pune,Cafeteria,Fruits,9.55,53.59,511.74,Damaged,Landfill
+1172,2025-08-19,Nashik,Cafeteria,Prepared Meals,17.44,158.37,2762.05,Demand Forecast Error,Donated
+743,2025-08-20,Nagpur,Supermarket,Vegetables,2.71,36.69,99.42,Storage Issues,Donated
+341,2025-08-20,Pune,Household,Dairy,11.27,75.55,851.43,Overproduction,Composted
+658,2025-08-20,Pune,Restaurant,Prepared Meals,3.4,130.18,442.61,Overproduction,Donated
+458,2025-08-20,Nagpur,Cafeteria,Dairy,2.49,77.6,193.22,Expired,Composted
+130,2025-08-20,Dhule,Supermarket,Vegetables,7.1,32.55,231.07,Demand Forecast Error,Donated
+475,2025-08-20,Mumbai,Household,Grains,5.26,37.12,195.23,Demand Forecast Error,Landfill
+1196,2025-08-20,Mumbai,Supermarket,Fruits,15.13,48.58,734.98,Demand Forecast Error,Composted
+958,2025-08-20,Dhule,Cafeteria,Vegetables,8.6,42.51,365.57,Demand Forecast Error,Landfill
+782,2025-08-21,Nagpur,Household,Bakery,12.79,70.95,907.49,Expired,Landfill
+99,2025-08-21,Pune,Restaurant,Prepared Meals,8.16,108.39,884.43,Overproduction,Donated
+1128,2025-08-21,Mumbai,Hotel,Grains,14.94,39.67,592.61,Expired,Composted
+920,2025-08-21,Mumbai,Hotel,Dairy,9.15,85.11,778.73,Overproduction,Donated
+673,2025-08-21,Pune,Cafeteria,Fruits,4.2,53.02,222.68,Damaged,Donated
+1068,2025-08-22,Nashik,Hotel,Dairy,9.63,58.35,561.94,Expired,Composted
+616,2025-08-22,Nashik,Restaurant,Vegetables,15.43,38.89,600.11,Expired,Landfill
+600,2025-08-23,Mumbai,Hotel,Prepared Meals,17.71,168.65,2986.85,Storage Issues,Landfill
+569,2025-08-23,Nagpur,Supermarket,Prepared Meals,8.08,128.33,1036.91,Overproduction,Landfill
+26,2025-08-24,Pune,Restaurant,Fruits,5.2,68.05,353.86,Overproduction,Landfill
+984,2025-08-25,Pune,Supermarket,Dairy,6.71,62.27,417.86,Storage Issues,Composted
+1130,2025-08-25,Nagpur,Cafeteria,Fruits,32.32,56.39,1822.6,Overproduction,Donated
+934,2025-08-25,Pune,Supermarket,Prepared Meals,4.89,173.37,847.79,Storage Issues,Composted
+244,2025-08-26,Pune,Household,Fruits,7.62,65.97,502.67,Overproduction,Composted
+771,2025-08-26,Dhule,Restaurant,Bakery,18.21,97.2,1770.0,Overproduction,Landfill
+502,2025-08-26,Mumbai,Cafeteria,Fruits,13.76,65.39,899.78,Expired,Landfill
+1089,2025-08-26,Pune,Restaurant,Vegetables,9.3,42.74,397.52,Overproduction,Composted
+824,2025-08-26,Pune,Household,Fruits,7.72,65.16,503.04,Overproduction,Landfill
+652,2025-08-27,Pune,Cafeteria,Bakery,6.11,92.64,566.04,Demand Forecast Error,Landfill
+986,2025-08-27,Pune,Cafeteria,Meat,10.46,211.59,2213.18,Storage Issues,Composted
+123,2025-08-27,Pune,Supermarket,Bakery,6.51,94.39,614.46,Damaged,Landfill
+3,2025-08-27,Pune,Restaurant,Grains,23.89,40.06,957.11,Damaged,Donated
+842,2025-08-28,Mumbai,Cafeteria,Bakery,20.71,84.5,1749.94,Expired,Composted
+316,2025-08-29,Pune,Household,Meat,0.84,188.81,158.6,Storage Issues,Donated
+730,2025-08-29,Nashik,Hotel,Dairy,27.13,53.05,1439.17,Overproduction,Donated
+156,2025-08-30,Pune,Household,Dairy,23.39,59.82,1399.16,Damaged,Animal Feed
+255,2025-08-30,Pune,Supermarket,Dairy,29.62,65.95,1953.41,Storage Issues,Animal Feed
+446,2025-08-30,Pune,Restaurant,Fruits,2.34,58.44,136.74,Storage Issues,Donated
+372,2025-08-30,Pune,Restaurant,Bakery,4.2,69.54,292.08,Storage Issues,Composted
+822,2025-08-31,Mumbai,Household,Vegetables,1.49,41.05,61.16,Demand Forecast Error,Donated
+819,2025-08-31,Nashik,Cafeteria,Grains,10.91,46.2,504.01,Overproduction,Donated
+237,2025-08-31,Dhule,Household,Prepared Meals,14.94,151.34,2261.07,Expired,Landfill
+479,2025-08-31,Dhule,Household,Vegetables,9.81,34.37,337.21,Overproduction,Animal Feed
+108,2025-08-31,Mumbai,Restaurant,Prepared Meals,9.64,135.18,1303.11,Overproduction,Donated
+162,2025-08-31,Dhule,Supermarket,Bakery,3.1,65.31,202.47,Expired,Landfill
+122,2025-09-01,Pune,Supermarket,Fruits,9.29,43.09,400.31,Demand Forecast Error,Animal Feed
+311,2025-09-01,Dhule,Supermarket,Prepared Meals,13.06,124.15,1621.46,Storage Issues,Landfill
+1049,2025-09-01,Pune,Cafeteria,Grains,8.71,44.51,387.7,Expired,Composted
+641,2025-09-02,Pune,Household,Grains,12.09,55.51,671.07,Overproduction,Animal Feed
+859,2025-09-02,Nashik,Restaurant,Meat,7.87,172.16,1354.89,Damaged,Donated
+1132,2025-09-02,Mumbai,Restaurant,Bakery,16.5,83.03,1370.01,Expired,Composted
+736,2025-09-02,Dhule,Hotel,Grains,6.41,41.66,267.01,Storage Issues,Donated
+80,2025-09-02,Pune,Hotel,Fruits,24.43,52.2,1275.35,Expired,Animal Feed
+283,2025-09-02,Pune,Cafeteria,Meat,9.27,211.3,1958.73,Storage Issues,Composted
+312,2025-09-03,Dhule,Hotel,Grains,19.65,57.29,1125.8,Expired,Animal Feed
+1071,2025-09-04,Pune,Hotel,Fruits,9.17,51.37,471.02,Overproduction,Composted
+257,2025-09-05,Pune,Household,Prepared Meals,14.18,126.58,1794.94,Expired,Landfill
+416,2025-09-05,Pune,Restaurant,Dairy,11.17,90.75,1013.66,Damaged,Landfill
+711,2025-09-05,Nagpur,Supermarket,Fruits,11.05,57.47,635.06,Damaged,Landfill
+49,2025-09-05,Nagpur,Supermarket,Prepared Meals,12.18,116.91,1424.01,Demand Forecast Error,Animal Feed
+827,2025-09-06,Pune,Hotel,Bakery,16.1,71.26,1147.35,Overproduction,Donated
+550,2025-09-06,Nagpur,Restaurant,Grains,4.36,53.23,232.08,Expired,Landfill
+813,2025-09-07,Mumbai,Supermarket,Grains,12.7,43.34,550.37,Overproduction,Donated
+60,2025-09-07,Pune,Restaurant,Fruits,25.89,52.72,1364.81,Expired,Animal Feed
+98,2025-09-07,Pune,Restaurant,Vegetables,10.35,30.93,320.17,Demand Forecast Error,Composted
+191,2025-09-07,Pune,Restaurant,Dairy,12.75,79.81,1017.52,Demand Forecast Error,Landfill
+75,2025-09-08,Nagpur,Household,Vegetables,6.17,26.53,163.71,Overproduction,Composted
+636,2025-09-08,Pune,Household,Bakery,10.81,67.45,729.18,Demand Forecast Error,Composted
+615,2025-09-08,Mumbai,Supermarket,Dairy,1.88,67.61,127.1,Damaged,Composted
+788,2025-09-08,Pune,Restaurant,Fruits,8.14,56.05,456.22,Storage Issues,Donated
+1062,2025-09-08,Nashik,Supermarket,Vegetables,16.06,33.94,545.0,Expired,Composted
+1149,2025-09-09,Mumbai,Household,Vegetables,3.17,28.81,91.33,Expired,Composted
+587,2025-09-09,Pune,Household,Fruits,13.66,65.05,888.57,Overproduction,Donated
+941,2025-09-10,Pune,Restaurant,Grains,13.15,46.44,610.65,Overproduction,Donated
+1183,2025-09-10,Nashik,Restaurant,Dairy,7.5,56.62,424.67,Expired,Composted
+422,2025-09-11,Pune,Supermarket,Prepared Meals,7.44,121.03,900.46,Expired,Landfill
+666,2025-09-11,Pune,Cafeteria,Prepared Meals,8.18,138.01,1128.96,Storage Issues,Donated
+875,2025-09-12,Dhule,Hotel,Vegetables,17.7,36.02,637.54,Expired,Composted
+866,2025-09-12,Pune,Cafeteria,Prepared Meals,13.16,164.39,2163.36,Expired,Composted
+8,2025-09-12,Pune,Supermarket,Bakery,5.79,103.24,597.78,Storage Issues,Donated
+175,2025-09-12,Nashik,Restaurant,Bakery,9.97,66.36,661.65,Expired,Composted
+184,2025-09-12,Pune,Restaurant,Vegetables,14.02,27.79,389.55,Overproduction,Composted
+932,2025-09-13,Mumbai,Supermarket,Bakery,2.13,101.67,216.56,Damaged,Donated
+86,2025-09-13,Pune,Supermarket,Fruits,3.56,57.16,203.48,Expired,Composted
+204,2025-09-13,Mumbai,Cafeteria,Vegetables,25.61,33.07,847.03,Overproduction,Landfill
+43,2025-09-13,Nashik,Restaurant,Bakery,7.54,85.18,642.29,Demand Forecast Error,Landfill
+1194,2025-09-14,Nagpur,Hotel,Prepared Meals,8.44,165.99,1400.95,Demand Forecast Error,Donated
+223,2025-09-14,Nashik,Restaurant,Fruits,11.82,69.6,822.72,Overproduction,Composted
+982,2025-09-14,Mumbai,Restaurant,Fruits,6.63,62.57,414.84,Storage Issues,Composted
+1041,2025-09-15,Mumbai,Cafeteria,Prepared Meals,7.85,147.55,1158.24,Damaged,Animal Feed
+1064,2025-09-15,Mumbai,Restaurant,Dairy,17.47,67.64,1181.62,Expired,Composted
+110,2025-09-15,Dhule,Household,Vegetables,4.74,37.47,177.62,Overproduction,Landfill
+906,2025-09-16,Mumbai,Supermarket,Vegetables,13.12,38.45,504.49,Demand Forecast Error,Composted
+541,2025-09-16,Nagpur,Restaurant,Fruits,7.18,41.42,297.4,Storage Issues,Landfill
+1045,2025-09-16,Mumbai,Restaurant,Dairy,1.86,59.47,110.61,Expired,Composted
+1077,2025-09-17,Mumbai,Restaurant,Prepared Meals,24.95,112.07,2796.24,Expired,Composted
+892,2025-09-17,Mumbai,Supermarket,Grains,13.35,39.22,523.64,Demand Forecast Error,Composted
+1197,2025-09-18,Pune,Cafeteria,Vegetables,9.37,42.45,397.76,Overproduction,Donated
+177,2025-09-19,Nagpur,Supermarket,Vegetables,8.25,45.18,372.74,Overproduction,Landfill
+430,2025-09-19,Nagpur,Cafeteria,Fruits,19.88,58.61,1165.1,Demand Forecast Error,Animal Feed
+212,2025-09-19,Nashik,Supermarket,Bakery,16.29,80.12,1305.14,Expired,Landfill
+15,2025-09-19,Pune,Cafeteria,Dairy,12.43,69.27,861.08,Storage Issues,Landfill
+774,2025-09-19,Nagpur,Cafeteria,Prepared Meals,9.77,138.43,1352.46,Expired,Composted
+395,2025-09-20,Nashik,Hotel,Meat,13.88,268.66,3729.06,Damaged,Donated
+236,2025-09-20,Pune,Cafeteria,Vegetables,0.65,26.52,17.24,Expired,Animal Feed
+697,2025-09-21,Pune,Hotel,Bakery,15.2,76.66,1165.22,Overproduction,Donated
+174,2025-09-21,Dhule,Supermarket,Grains,4.24,37.77,160.13,Demand Forecast Error,Donated
+727,2025-09-21,Dhule,Household,Fruits,10.77,42.29,455.49,Expired,Composted
+793,2025-09-21,Pune,Cafeteria,Bakery,10.03,108.43,1087.6,Expired,Composted
+1119,2025-09-21,Pune,Restaurant,Prepared Meals,23.52,163.78,3852.01,Expired,Landfill
+225,2025-09-21,Pune,Supermarket,Grains,9.98,44.28,441.95,Demand Forecast Error,Landfill
+461,2025-09-22,Mumbai,Cafeteria,Meat,3.13,280.62,878.34,Overproduction,Donated
+681,2025-09-22,Nashik,Supermarket,Fruits,21.78,67.81,1476.84,Expired,Landfill
+1137,2025-09-22,Mumbai,Supermarket,Grains,4.52,43.14,195.01,Demand Forecast Error,Composted
+676,2025-09-22,Nagpur,Restaurant,Fruits,12.22,56.02,684.56,Demand Forecast Error,Donated
+713,2025-09-23,Dhule,Restaurant,Vegetables,2.77,36.81,101.95,Demand Forecast Error,Landfill
+318,2025-09-23,Pune,Restaurant,Bakery,11.63,96.72,1124.81,Expired,Composted
+317,2025-09-24,Nashik,Restaurant,Bakery,9.49,100.5,953.72,Expired,Composted
+1033,2025-09-24,Mumbai,Supermarket,Prepared Meals,2.46,124.04,305.15,Expired,Landfill
+737,2025-09-24,Pune,Cafeteria,Dairy,25.91,90.99,2357.67,Expired,Composted
+760,2025-09-24,Pune,Restaurant,Dairy,8.43,60.12,506.77,Storage Issues,Animal Feed
+731,2025-09-24,Dhule,Hotel,Prepared Meals,12.33,121.64,1499.81,Demand Forecast Error,Donated
+1009,2025-09-25,Pune,Restaurant,Fruits,21.89,71.26,1559.79,Storage Issues,Composted
+377,2025-09-26,Pune,Supermarket,Vegetables,2.78,43.33,120.44,Storage Issues,Composted
+13,2025-09-26,Nashik,Cafeteria,Meat,8.45,247.65,2092.64,Storage Issues,Landfill
+1002,2025-09-26,Pune,Supermarket,Bakery,13.38,107.47,1437.96,Storage Issues,Donated
+662,2025-09-26,Nagpur,Cafeteria,Fruits,16.21,69.39,1124.81,Expired,Composted
+886,2025-09-26,Pune,Cafeteria,Bakery,19.95,66.3,1322.77,Demand Forecast Error,Donated
+557,2025-09-26,Mumbai,Supermarket,Bakery,3.84,76.61,294.2,Expired,Landfill
+631,2025-09-26,Pune,Cafeteria,Dairy,6.48,84.41,547.0,Expired,Landfill
+215,2025-09-26,Pune,Supermarket,Bakery,3.85,64.97,250.13,Overproduction,Landfill
+603,2025-09-27,Mumbai,Cafeteria,Grains,10.55,47.67,502.92,Storage Issues,Donated
+471,2025-09-27,Mumbai,Hotel,Grains,9.48,36.98,350.56,Overproduction,Animal Feed
+432,2025-09-27,Mumbai,Cafeteria,Prepared Meals,19.8,164.22,3251.47,Overproduction,Composted
+739,2025-09-27,Nagpur,Restaurant,Grains,5.49,47.05,258.3,Expired,Composted
+805,2025-09-27,Pune,Restaurant,Dairy,11.64,60.69,706.46,Expired,Composted
+757,2025-09-27,Pune,Restaurant,Vegetables,26.79,35.13,941.23,Overproduction,Composted
+59,2025-09-29,Pune,Restaurant,Vegetables,27.19,33.83,919.73,Storage Issues,Composted
+1036,2025-09-29,Pune,Hotel,Fruits,10.34,66.37,686.22,Expired,Animal Feed
+1139,2025-09-29,Nashik,Restaurant,Vegetables,33.1,30.01,993.2,Demand Forecast Error,Composted
+878,2025-09-29,Dhule,Cafeteria,Meat,9.76,197.44,1926.99,Storage Issues,Landfill
+62,2025-09-29,Mumbai,Household,Grains,5.87,36.95,216.9,Storage Issues,Donated
+378,2025-09-30,Nagpur,Cafeteria,Fruits,9.54,69.28,660.92,Expired,Composted
+512,2025-09-30,Nashik,Restaurant,Fruits,26.2,60.9,1595.5,Expired,Landfill
+391,2025-09-30,Pune,Restaurant,Vegetables,3.84,33.36,128.09,Damaged,Landfill
+360,2025-10-01,Mumbai,Restaurant,Vegetables,6.46,45.11,291.41,Damaged,Donated
+895,2025-10-01,Dhule,Household,Fruits,3.54,50.3,178.06,Overproduction,Landfill
+463,2025-10-01,Pune,Supermarket,Dairy,7.25,63.7,461.8,Demand Forecast Error,Donated
+1065,2025-10-02,Pune,Supermarket,Grains,24.1,36.67,883.68,Damaged,Donated
+493,2025-10-02,Nagpur,Hotel,Dairy,12.97,83.64,1084.75,Expired,Composted
+1098,2025-10-03,Mumbai,Restaurant,Prepared Meals,21.04,148.54,3125.25,Storage Issues,Landfill
+234,2025-10-04,Pune,Supermarket,Prepared Meals,12.18,114.54,1395.1,Demand Forecast Error,Composted
+247,2025-10-04,Pune,Supermarket,Fruits,13.73,71.12,976.44,Storage Issues,Donated
+42,2025-10-04,Dhule,Hotel,Prepared Meals,12.71,114.42,1454.33,Storage Issues,Landfill
+1073,2025-10-04,Pune,Restaurant,Prepared Meals,8.71,168.4,1466.73,Damaged,Composted
+51,2025-10-05,Nagpur,Restaurant,Fruits,33.1,50.67,1677.16,Expired,Composted
+14,2025-10-05,Nashik,Restaurant,Meat,18.65,181.6,3386.86,Overproduction,Donated
+742,2025-10-06,Pune,Supermarket,Prepared Meals,17.07,144.68,2469.74,Demand Forecast Error,Landfill
+714,2025-10-06,Nashik,Restaurant,Bakery,7.32,70.57,516.58,Expired,Composted
+207,2025-10-06,Pune,Supermarket,Prepared Meals,8.72,154.94,1351.08,Overproduction,Animal Feed
+1134,2025-10-06,Mumbai,Household,Dairy,12.41,80.81,1002.86,Demand Forecast Error,Animal Feed
+423,2025-10-07,Mumbai,Supermarket,Meat,11.7,241.54,2826.05,Overproduction,Landfill
+489,2025-10-07,Pune,Restaurant,Vegetables,5.93,37.0,219.41,Demand Forecast Error,Animal Feed
+657,2025-10-07,Pune,Hotel,Prepared Meals,7.86,140.31,1102.84,Storage Issues,Landfill
+128,2025-10-07,Pune,Cafeteria,Bakery,4.43,103.31,457.68,Demand Forecast Error,Composted
+320,2025-10-08,Pune,Restaurant,Vegetables,12.23,44.84,548.36,Damaged,Composted
+89,2025-10-08,Mumbai,Household,Prepared Meals,16.11,106.3,1712.42,Storage Issues,Donated
+1148,2025-10-08,Nashik,Cafeteria,Vegetables,13.02,26.84,349.45,Overproduction,Donated
+911,2025-10-09,Mumbai,Household,Bakery,15.63,67.29,1051.7,Storage Issues,Animal Feed
+645,2025-10-09,Pune,Supermarket,Fruits,18.39,43.45,798.97,Storage Issues,Landfill
+370,2025-10-09,Mumbai,Supermarket,Dairy,21.64,61.31,1326.83,Overproduction,Donated
+173,2025-10-09,Nashik,Cafeteria,Vegetables,4.45,33.96,151.14,Overproduction,Donated
+864,2025-10-09,Pune,Restaurant,Fruits,16.15,48.21,778.65,Demand Forecast Error,Animal Feed
+1058,2025-10-09,Dhule,Supermarket,Grains,23.17,44.59,1033.04,Damaged,Donated
+1061,2025-10-09,Dhule,Supermarket,Dairy,18.4,54.69,1006.22,Overproduction,Donated
+2,2025-10-10,Mumbai,Hotel,Prepared Meals,1.14,170.42,194.28,Expired,Landfill
+734,2025-10-10,Mumbai,Restaurant,Meat,8.7,273.69,2381.07,Damaged,Composted
+402,2025-10-11,Nagpur,Household,Fruits,4.15,43.12,178.95,Demand Forecast Error,Donated
+815,2025-10-11,Mumbai,Restaurant,Bakery,9.78,86.2,843.0,Damaged,Landfill
+836,2025-10-11,Mumbai,Supermarket,Meat,12.21,225.78,2756.72,Expired,Landfill
+598,2025-10-12,Nagpur,Restaurant,Prepared Meals,12.02,108.92,1309.26,Storage Issues,Composted
+210,2025-10-12,Pune,Cafeteria,Meat,8.78,233.64,2051.34,Expired,Landfill
+112,2025-10-12,Pune,Restaurant,Prepared Meals,2.89,180.24,520.89,Overproduction,Donated
+107,2025-10-12,Pune,Supermarket,Prepared Meals,10.13,168.12,1703.06,Overproduction,Donated
+766,2025-10-12,Nagpur,Supermarket,Vegetables,10.05,29.36,295.06,Demand Forecast Error,Composted
+602,2025-10-12,Pune,Cafeteria,Vegetables,12.35,26.68,329.51,Demand Forecast Error,Landfill
+50,2025-10-12,Pune,Cafeteria,Bakery,1.77,103.78,183.7,Overproduction,Donated
+806,2025-10-13,Pune,Restaurant,Dairy,6.25,59.44,371.48,Storage Issues,Landfill
+690,2025-10-13,Pune,Hotel,Vegetables,16.5,29.28,483.2,Storage Issues,Animal Feed
+25,2025-10-13,Pune,Cafeteria,Meat,23.71,279.0,6615.04,Overproduction,Donated
+278,2025-10-13,Mumbai,Restaurant,Fruits,5.21,49.44,257.6,Expired,Composted
+725,2025-10-14,Nagpur,Household,Fruits,4.96,57.87,287.03,Overproduction,Donated
+160,2025-10-14,Pune,Hotel,Vegetables,12.57,44.28,556.56,Overproduction,Donated
+918,2025-10-14,Mumbai,Household,Meat,43.29,209.4,9065.07,Overproduction,Donated
+16,2025-10-14,Nashik,Hotel,Prepared Meals,4.33,173.66,751.95,Damaged,Landfill
+955,2025-10-14,Pune,Household,Dairy,11.46,63.81,731.27,Demand Forecast Error,Composted
+476,2025-10-14,Mumbai,Restaurant,Fruits,2.13,48.29,102.86,Overproduction,Donated
+613,2025-10-14,Mumbai,Supermarket,Vegetables,9.65,39.91,385.18,Overproduction,Composted
+249,2025-10-15,Nagpur,Restaurant,Bakery,8.66,98.68,854.54,Overproduction,Donated
+213,2025-10-15,Nagpur,Restaurant,Meat,12.18,192.4,2343.42,Demand Forecast Error,Composted
+106,2025-10-15,Nashik,Supermarket,Vegetables,12.24,35.41,433.42,Demand Forecast Error,Donated
+990,2025-10-15,Dhule,Supermarket,Dairy,4.21,61.06,257.08,Overproduction,Donated
+1133,2025-10-17,Mumbai,Hotel,Prepared Meals,20.06,153.88,3086.89,Expired,Composted
+639,2025-10-17,Nagpur,Supermarket,Dairy,28.53,70.07,1999.04,Overproduction,Donated
+559,2025-10-17,Mumbai,Household,Fruits,4.53,47.72,216.17,Overproduction,Donated
+261,2025-10-17,Pune,Household,Prepared Meals,31.11,137.35,4272.95,Damaged,Donated
+745,2025-10-18,Pune,Supermarket,Meat,12.88,281.09,3620.41,Overproduction,Landfill
+71,2025-10-18,Pune,Supermarket,Bakery,4.08,103.68,423.01,Overproduction,Composted
+135,2025-10-18,Nashik,Cafeteria,Bakery,8.93,99.87,891.87,Overproduction,Composted
+692,2025-10-18,Mumbai,Supermarket,Prepared Meals,7.95,149.31,1186.98,Damaged,Donated
+105,2025-10-18,Mumbai,Hotel,Dairy,12.32,84.53,1041.47,Expired,Landfill
+484,2025-10-18,Mumbai,Cafeteria,Grains,10.34,51.67,534.25,Expired,Composted
+716,2025-10-19,Nagpur,Household,Prepared Meals,16.55,178.71,2957.58,Overproduction,Composted
+1012,2025-10-19,Pune,Household,Prepared Meals,13.16,135.92,1788.72,Damaged,Landfill
+852,2025-10-20,Pune,Supermarket,Vegetables,19.84,39.69,787.49,Damaged,Donated
+860,2025-10-20,Pune,Restaurant,Fruits,4.69,51.89,243.37,Expired,Composted
+686,2025-10-20,Pune,Supermarket,Meat,14.78,222.68,3291.28,Storage Issues,Animal Feed
+596,2025-10-20,Dhule,Household,Dairy,2.81,87.46,245.76,Demand Forecast Error,Donated
+1087,2025-10-20,Mumbai,Restaurant,Vegetables,10.19,31.79,323.95,Expired,Composted
+591,2025-10-20,Nagpur,Hotel,Fruits,17.15,67.07,1150.18,Overproduction,Donated
+551,2025-10-21,Nagpur,Restaurant,Bakery,13.78,94.55,1302.85,Storage Issues,Composted
+103,2025-10-21,Dhule,Household,Bakery,9.9,78.58,777.96,Overproduction,Composted
+428,2025-10-21,Nagpur,Restaurant,Fruits,22.85,51.18,1169.37,Overproduction,Animal Feed
+92,2025-10-21,Nagpur,Cafeteria,Grains,16.41,56.27,923.42,Overproduction,Animal Feed
+654,2025-10-21,Pune,Cafeteria,Vegetables,13.15,29.57,388.86,Storage Issues,Composted
+472,2025-10-21,Mumbai,Hotel,Vegetables,2.96,34.38,101.77,Storage Issues,Composted
+1199,2025-10-21,Pune,Household,Vegetables,18.58,38.05,706.93,Demand Forecast Error,Landfill
+291,2025-10-22,Pune,Supermarket,Fruits,9.15,44.86,410.43,Storage Issues,Donated
+837,2025-10-23,Nashik,Supermarket,Dairy,37.9,77.98,2955.36,Overproduction,Landfill
+1001,2025-10-23,Nashik,Household,Grains,7.73,49.94,386.02,Demand Forecast Error,Landfill
+227,2025-10-23,Nashik,Cafeteria,Vegetables,10.8,37.97,410.03,Expired,Composted
+336,2025-10-23,Pune,Hotel,Dairy,11.11,67.57,750.68,Overproduction,Landfill
+885,2025-10-24,Dhule,Supermarket,Vegetables,16.24,36.49,592.6,Storage Issues,Landfill
+166,2025-10-25,Nashik,Restaurant,Bakery,9.47,104.01,985.0,Damaged,Landfill
+514,2025-10-26,Dhule,Restaurant,Meat,5.79,165.69,959.37,Storage Issues,Composted
+741,2025-10-26,Pune,Supermarket,Bakery,9.01,78.77,709.73,Overproduction,Landfill
+1025,2025-10-27,Nagpur,Household,Fruits,26.58,56.29,1496.27,Overproduction,Landfill
+867,2025-10-27,Mumbai,Household,Fruits,7.46,52.83,394.14,Overproduction,Landfill
+149,2025-10-27,Nagpur,Restaurant,Prepared Meals,10.29,117.93,1213.51,Demand Forecast Error,Animal Feed
+849,2025-10-27,Pune,Cafeteria,Vegetables,9.46,37.86,358.17,Damaged,Donated
+28,2025-10-28,Nagpur,Supermarket,Bakery,22.28,85.98,1915.61,Storage Issues,Composted
+433,2025-10-29,Dhule,Restaurant,Vegetables,10.39,39.27,407.97,Storage Issues,Donated
+302,2025-10-29,Pune,Restaurant,Dairy,11.77,67.75,797.37,Overproduction,Composted
+794,2025-10-29,Pune,Restaurant,Bakery,7.77,88.92,690.94,Overproduction,Donated
+605,2025-10-29,Dhule,Cafeteria,Bakery,14.74,78.73,1160.45,Expired,Animal Feed
+524,2025-10-29,Pune,Restaurant,Dairy,6.4,68.01,435.25,Expired,Landfill
+1040,2025-10-29,Nagpur,Restaurant,Prepared Meals,22.14,145.67,3225.23,Demand Forecast Error,Landfill
+553,2025-10-30,Pune,Restaurant,Bakery,17.81,101.86,1814.19,Overproduction,Donated
+334,2025-10-30,Pune,Household,Prepared Meals,11.03,169.55,1870.14,Expired,Landfill
+38,2025-10-30,Pune,Supermarket,Prepared Meals,12.33,147.86,1823.16,Expired,Animal Feed
+482,2025-10-30,Nashik,Restaurant,Grains,10.05,36.1,362.79,Expired,Composted
+545,2025-10-31,Pune,Cafeteria,Fruits,5.97,57.7,344.46,Overproduction,Composted
+388,2025-10-31,Dhule,Hotel,Bakery,5.06,77.39,391.58,Overproduction,Donated
+101,2025-10-31,Dhule,Hotel,Dairy,7.12,87.53,623.21,Storage Issues,Landfill
+84,2025-10-31,Nashik,Cafeteria,Fruits,5.37,44.23,237.5,Overproduction,Landfill
+90,2025-10-31,Nagpur,Supermarket,Vegetables,7.48,31.47,235.37,Storage Issues,Donated
+611,2025-11-01,Mumbai,Cafeteria,Prepared Meals,4.6,106.62,490.45,Expired,Animal Feed
+582,2025-11-01,Nagpur,Restaurant,Bakery,27.06,102.09,2762.5,Expired,Composted
+1097,2025-11-01,Mumbai,Household,Dairy,11.89,65.89,783.47,Overproduction,Donated
+1080,2025-11-02,Mumbai,Restaurant,Vegetables,8.12,35.06,284.72,Overproduction,Landfill
+1016,2025-11-02,Mumbai,Hotel,Dairy,17.88,89.6,1602.06,Storage Issues,Donated
+868,2025-11-02,Pune,Restaurant,Dairy,10.87,59.14,642.81,Expired,Composted
+816,2025-11-02,Pune,Supermarket,Prepared Meals,18.85,126.14,2377.79,Storage Issues,Landfill
+589,2025-11-02,Nashik,Cafeteria,Bakery,2.86,88.75,253.83,Demand Forecast Error,Landfill
+459,2025-11-03,Pune,Restaurant,Vegetables,5.3,33.93,179.85,Overproduction,Animal Feed
+1086,2025-11-03,Dhule,Restaurant,Dairy,7.8,77.32,603.08,Damaged,Donated
+1125,2025-11-03,Dhule,Restaurant,Vegetables,14.76,39.59,584.39,Overproduction,Composted
+963,2025-11-03,Nashik,Restaurant,Grains,19.16,44.08,844.55,Demand Forecast Error,Donated
+19,2025-11-03,Pune,Supermarket,Bakery,8.87,94.63,839.37,Overproduction,Composted
+513,2025-11-03,Dhule,Supermarket,Vegetables,16.47,33.15,545.97,Storage Issues,Donated
+1093,2025-11-04,Nagpur,Hotel,Dairy,15.89,68.84,1093.91,Expired,Composted
+1126,2025-11-04,Pune,Hotel,Bakery,4.59,103.33,474.28,Demand Forecast Error,Donated
+93,2025-11-04,Nagpur,Hotel,Dairy,7.3,69.38,506.44,Demand Forecast Error,Composted
+1024,2025-11-04,Nagpur,Household,Bakery,8.93,102.76,917.63,Overproduction,Landfill
+590,2025-11-04,Pune,Restaurant,Prepared Meals,15.86,144.57,2292.93,Overproduction,Landfill
+865,2025-11-05,Dhule,Supermarket,Prepared Meals,11.82,165.1,1951.48,Demand Forecast Error,Landfill
+1144,2025-11-05,Pune,Restaurant,Meat,4.96,248.02,1230.16,Damaged,Composted
+361,2025-11-05,Pune,Supermarket,Vegetables,10.3,32.74,337.25,Expired,Landfill
+775,2025-11-05,Nagpur,Hotel,Meat,13.22,175.83,2324.5,Overproduction,Donated
+723,2025-11-05,Nagpur,Supermarket,Bakery,9.54,69.32,661.28,Demand Forecast Error,Composted
+1163,2025-11-06,Nagpur,Restaurant,Dairy,29.62,90.53,2681.59,Damaged,Landfill
+477,2025-11-06,Nagpur,Hotel,Vegetables,22.7,39.94,906.73,Expired,Landfill
+650,2025-11-06,Nagpur,Hotel,Meat,8.12,198.88,1614.95,Expired,Composted
+1158,2025-11-07,Pune,Restaurant,Meat,6.07,220.14,1336.25,Damaged,Landfill
+1150,2025-11-07,Pune,Household,Fruits,9.77,59.06,577.02,Storage Issues,Composted
+856,2025-11-07,Pune,Household,Bakery,5.47,95.19,520.67,Overproduction,Composted
+882,2025-11-07,Nagpur,Household,Bakery,18.56,109.38,2030.17,Damaged,Composted
+780,2025-11-07,Dhule,Household,Fruits,2.84,66.02,187.51,Demand Forecast Error,Donated
+560,2025-11-07,Mumbai,Restaurant,Prepared Meals,3.36,120.26,404.06,Demand Forecast Error,Landfill
+1007,2025-11-07,Mumbai,Supermarket,Meat,12.09,241.53,2920.14,Expired,Composted
+297,2025-11-07,Nashik,Restaurant,Dairy,6.19,66.54,411.9,Overproduction,Composted
+643,2025-11-08,Nagpur,Restaurant,Fruits,17.4,57.32,997.41,Storage Issues,Donated
+1127,2025-11-08,Mumbai,Cafeteria,Fruits,12.47,57.6,718.31,Overproduction,Donated
+146,2025-11-08,Mumbai,Household,Vegetables,11.14,44.54,496.16,Damaged,Composted
+835,2025-11-08,Pune,Supermarket,Dairy,5.16,65.29,336.9,Overproduction,Composted
+232,2025-11-09,Pune,Supermarket,Vegetables,16.35,30.29,495.28,Demand Forecast Error,Donated
+125,2025-11-09,Pune,Restaurant,Bakery,12.9,84.93,1095.58,Demand Forecast Error,Landfill
+1042,2025-11-09,Nashik,Supermarket,Bakery,27.08,93.78,2539.49,Expired,Landfill
+151,2025-11-09,Pune,Household,Dairy,9.51,65.52,623.06,Storage Issues,Donated
+6,2025-11-10,Nashik,Cafeteria,Prepared Meals,5.33,141.73,755.41,Overproduction,Composted
+610,2025-11-10,Pune,Household,Fruits,22.44,69.03,1549.04,Damaged,Animal Feed
+37,2025-11-10,Mumbai,Restaurant,Prepared Meals,6.76,160.58,1085.51,Demand Forecast Error,Composted
+668,2025-11-11,Pune,Hotel,Meat,8.67,216.59,1877.82,Overproduction,Animal Feed
+427,2025-11-12,Pune,Cafeteria,Meat,8.77,186.92,1639.25,Expired,Animal Feed
+829,2025-11-12,Dhule,Supermarket,Prepared Meals,13.86,177.92,2466.02,Expired,Landfill
+492,2025-11-13,Pune,Cafeteria,Prepared Meals,21.11,149.55,3156.97,Overproduction,Donated
+504,2025-11-13,Mumbai,Supermarket,Grains,4.74,44.08,208.94,Demand Forecast Error,Composted
+1023,2025-11-14,Pune,Restaurant,Prepared Meals,4.31,106.83,460.45,Expired,Landfill
+921,2025-11-15,Pune,Supermarket,Fruits,14.48,46.1,667.6,Demand Forecast Error,Animal Feed
+396,2025-11-16,Dhule,Cafeteria,Fruits,6.6,45.5,300.27,Overproduction,Donated
+558,2025-11-16,Dhule,Supermarket,Bakery,8.32,72.9,606.5,Overproduction,Landfill
+781,2025-11-17,Pune,Restaurant,Fruits,2.63,62.85,165.29,Overproduction,Donated
+812,2025-11-17,Pune,Cafeteria,Meat,17.1,220.76,3775.06,Overproduction,Donated
+517,2025-11-18,Mumbai,Restaurant,Bakery,6.76,106.87,722.43,Expired,Composted
+1141,2025-11-18,Pune,Household,Dairy,10.85,66.14,717.57,Expired,Composted
+904,2025-11-19,Mumbai,Cafeteria,Fruits,10.01,67.99,680.55,Expired,Composted
+1004,2025-11-20,Pune,Hotel,Prepared Meals,18.45,139.72,2577.78,Expired,Animal Feed
+375,2025-11-20,Mumbai,Supermarket,Fruits,20.67,44.36,916.85,Demand Forecast Error,Donated
+35,2025-11-21,Dhule,Restaurant,Bakery,14.62,79.78,1166.41,Storage Issues,Composted
+565,2025-11-21,Dhule,Cafeteria,Bakery,14.58,65.01,947.8,Damaged,Donated
+358,2025-11-22,Mumbai,Restaurant,Vegetables,7.02,36.9,259.06,Damaged,Animal Feed
+362,2025-11-22,Pune,Restaurant,Fruits,9.71,55.85,542.32,Demand Forecast Error,Donated
+389,2025-11-22,Mumbai,Restaurant,Fruits,4.94,70.88,350.17,Expired,Animal Feed
+48,2025-11-22,Mumbai,Hotel,Vegetables,2.52,29.28,73.78,Expired,Composted
+579,2025-11-23,Nashik,Restaurant,Dairy,8.35,74.41,621.31,Damaged,Landfill
+364,2025-11-23,Mumbai,Supermarket,Bakery,29.48,88.16,2599.01,Overproduction,Landfill
+740,2025-11-24,Mumbai,Supermarket,Fruits,22.32,48.96,1092.72,Overproduction,Composted
+95,2025-11-24,Mumbai,Supermarket,Grains,8.97,53.52,480.06,Expired,Composted
+828,2025-11-24,Pune,Supermarket,Bakery,14.41,64.76,933.22,Demand Forecast Error,Animal Feed
+304,2025-11-24,Dhule,Household,Vegetables,15.63,37.12,580.24,Storage Issues,Donated
+179,2025-11-25,Pune,Cafeteria,Prepared Meals,38.9,159.06,6187.51,Overproduction,Donated
+592,2025-11-26,Pune,Cafeteria,Fruits,6.21,59.73,370.92,Demand Forecast Error,Landfill
+220,2025-11-26,Pune,Supermarket,Dairy,12.57,77.61,975.54,Storage Issues,Animal Feed
+1037,2025-11-26,Pune,Hotel,Fruits,25.77,44.62,1149.84,Expired,Composted
+67,2025-11-27,Pune,Household,Prepared Meals,21.0,162.9,3420.83,Overproduction,Donated
+345,2025-11-27,Mumbai,Supermarket,Fruits,3.45,65.8,227.01,Expired,Composted
+1108,2025-11-28,Nashik,Restaurant,Fruits,2.23,62.17,138.63,Expired,Composted
+1154,2025-11-28,Mumbai,Household,Prepared Meals,4.7,129.52,608.72,Demand Forecast Error,Composted
+202,2025-11-28,Dhule,Supermarket,Fruits,19.39,51.07,990.32,Damaged,Landfill
+843,2025-11-28,Mumbai,Hotel,Bakery,9.47,88.65,839.48,Expired,Landfill
+840,2025-11-29,Pune,Restaurant,Meat,6.89,253.62,1747.44,Storage Issues,Donated
+943,2025-11-30,Pune,Restaurant,Fruits,21.88,68.39,1496.46,Damaged,Donated
+529,2025-12-01,Nagpur,Hotel,Prepared Meals,9.85,145.55,1433.67,Storage Issues,Landfill
+1170,2025-12-01,Mumbai,Restaurant,Grains,8.52,50.73,432.2,Demand Forecast Error,Landfill
+324,2025-12-01,Nagpur,Restaurant,Vegetables,5.45,38.36,209.07,Demand Forecast Error,Composted
+642,2025-12-01,Pune,Restaurant,Fruits,6.19,55.68,344.68,Storage Issues,Donated
+153,2025-12-01,Pune,Cafeteria,Dairy,9.28,71.82,666.48,Overproduction,Donated
+1081,2025-12-02,Pune,Restaurant,Prepared Meals,18.54,167.85,3111.95,Overproduction,Donated
+1103,2025-12-02,Mumbai,Restaurant,Fruits,3.63,60.45,219.45,Expired,Composted
+969,2025-12-02,Mumbai,Household,Vegetables,12.41,36.05,447.33,Overproduction,Composted
+715,2025-12-02,Nagpur,Restaurant,Bakery,10.35,67.45,698.14,Overproduction,Donated
+669,2025-12-02,Pune,Hotel,Vegetables,15.62,30.32,473.63,Storage Issues,Donated
+804,2025-12-02,Pune,Cafeteria,Fruits,15.1,41.36,624.47,Storage Issues,Composted
+530,2025-12-03,Mumbai,Supermarket,Meat,25.95,197.77,5132.25,Expired,Composted
+61,2025-12-03,Mumbai,Hotel,Dairy,54.76,68.61,3756.98,Damaged,Landfill
+733,2025-12-03,Mumbai,Cafeteria,Vegetables,14.21,42.72,607.01,Overproduction,Donated
+1006,2025-12-03,Pune,Restaurant,Dairy,6.51,66.66,433.97,Expired,Animal Feed
+577,2025-12-04,Nagpur,Household,Vegetables,16.65,35.53,591.57,Demand Forecast Error,Composted
+586,2025-12-04,Nagpur,Cafeteria,Grains,13.88,38.62,536.11,Storage Issues,Composted
+527,2025-12-04,Pune,Restaurant,Vegetables,2.41,29.39,70.82,Expired,Landfill
+264,2025-12-04,Mumbai,Restaurant,Vegetables,4.52,29.5,133.36,Expired,Composted
+452,2025-12-04,Mumbai,Cafeteria,Bakery,13.08,88.59,1158.76,Expired,Landfill
+1067,2025-12-04,Pune,Supermarket,Grains,10.0,48.6,486.01,Expired,Composted
+438,2025-12-05,Pune,Supermarket,Fruits,7.31,41.56,303.8,Expired,Composted
+421,2025-12-05,Nagpur,Supermarket,Grains,27.36,53.42,1461.69,Expired,Animal Feed
+862,2025-12-05,Pune,Supermarket,Vegetables,29.64,29.46,873.26,Damaged,Donated
+24,2025-12-05,Mumbai,Hotel,Vegetables,2.29,33.04,75.67,Expired,Composted
+1182,2025-12-05,Pune,Restaurant,Prepared Meals,10.74,151.19,1623.78,Storage Issues,Donated
+499,2025-12-05,Pune,Restaurant,Grains,3.06,48.26,147.68,Overproduction,Landfill
+722,2025-12-06,Mumbai,Hotel,Vegetables,5.73,27.46,157.33,Overproduction,Donated
+693,2025-12-06,Pune,Restaurant,Vegetables,13.46,35.66,480.02,Damaged,Composted
+1143,2025-12-06,Pune,Cafeteria,Bakery,9.45,74.17,700.88,Overproduction,Landfill
+470,2025-12-07,Dhule,Household,Fruits,16.64,61.38,1021.43,Storage Issues,Composted
+491,2025-12-07,Mumbai,Household,Dairy,29.96,90.97,2725.51,Damaged,Composted
+382,2025-12-08,Nagpur,Household,Prepared Meals,31.81,122.87,3908.36,Expired,Composted
+754,2025-12-08,Nashik,Household,Fruits,13.35,66.53,888.12,Storage Issues,Donated
+348,2025-12-08,Mumbai,Household,Grains,12.14,46.83,568.46,Demand Forecast Error,Composted
+409,2025-12-08,Mumbai,Restaurant,Prepared Meals,6.75,156.23,1054.56,Expired,Landfill
+680,2025-12-08,Pune,Household,Vegetables,2.61,31.74,82.83,Overproduction,Composted
+764,2025-12-08,Pune,Supermarket,Bakery,16.15,72.48,1170.54,Overproduction,Donated
+319,2025-12-09,Pune,Restaurant,Fruits,7.8,70.56,550.34,Overproduction,Composted
+181,2025-12-09,Dhule,Household,Dairy,11.36,80.33,912.54,Demand Forecast Error,Donated
+286,2025-12-09,Mumbai,Restaurant,Fruits,7.59,62.86,477.09,Overproduction,Landfill
+81,2025-12-10,Pune,Supermarket,Bakery,11.97,66.58,797.01,Storage Issues,Donated
+936,2025-12-10,Pune,Supermarket,Vegetables,7.31,39.8,290.91,Storage Issues,Donated
+1109,2025-12-10,Nagpur,Household,Grains,14.26,35.04,499.7,Demand Forecast Error,Composted
+949,2025-12-12,Nagpur,Supermarket,Fruits,8.77,64.49,565.6,Demand Forecast Error,Landfill
+694,2025-12-12,Mumbai,Household,Fruits,11.8,52.88,623.93,Overproduction,Composted
+383,2025-12-12,Dhule,Household,Prepared Meals,8.32,179.07,1489.87,Demand Forecast Error,Landfill
+926,2025-12-12,Mumbai,Cafeteria,Dairy,11.61,90.91,1055.48,Storage Issues,Landfill
+763,2025-12-13,Pune,Cafeteria,Vegetables,5.9,40.66,239.91,Expired,Composted
+571,2025-12-13,Nashik,Supermarket,Fruits,2.65,47.2,125.09,Demand Forecast Error,Donated
+965,2025-12-13,Pune,Restaurant,Prepared Meals,8.87,177.97,1578.62,Damaged,Animal Feed
+640,2025-12-13,Mumbai,Cafeteria,Bakery,28.06,94.59,2654.21,Damaged,Donated
+671,2025-12-14,Pune,Supermarket,Meat,18.53,208.7,3867.25,Overproduction,Animal Feed
+340,2025-12-14,Mumbai,Household,Bakery,2.88,105.9,304.99,Demand Forecast Error,Landfill
+776,2025-12-14,Mumbai,Hotel,Bakery,12.55,80.47,1009.96,Expired,Composted
+448,2025-12-15,Nashik,Hotel,Prepared Meals,12.76,116.34,1484.56,Demand Forecast Error,Donated
+293,2025-12-15,Mumbai,Hotel,Dairy,11.84,80.1,948.4,Storage Issues,Landfill
+274,2025-12-16,Nashik,Household,Fruits,4.36,62.63,273.06,Expired,Landfill
+1054,2025-12-16,Mumbai,Supermarket,Bakery,5.6,65.87,368.86,Overproduction,Composted
+1083,2025-12-16,Nashik,Hotel,Prepared Meals,3.94,165.58,652.39,Damaged,Composted
+684,2025-12-16,Mumbai,Supermarket,Vegetables,5.7,36.58,208.53,Expired,Landfill
+515,2025-12-17,Nagpur,Supermarket,Meat,11.05,178.97,1977.66,Damaged,Donated
+649,2025-12-17,Pune,Hotel,Grains,8.14,43.32,352.66,Overproduction,Landfill
+195,2025-12-17,Mumbai,Supermarket,Bakery,4.34,74.66,324.02,Storage Issues,Composted
+751,2025-12-17,Pune,Hotel,Prepared Meals,8.61,112.33,967.14,Storage Issues,Composted
+683,2025-12-17,Mumbai,Restaurant,Fruits,27.73,50.75,1407.32,Expired,Landfill
+451,2025-12-17,Nashik,Hotel,Prepared Meals,6.49,157.29,1020.82,Overproduction,Donated
+200,2025-12-18,Dhule,Supermarket,Prepared Meals,1.5,174.74,262.11,Overproduction,Donated
+503,2025-12-18,Pune,Supermarket,Prepared Meals,19.28,176.74,3407.59,Storage Issues,Composted
+999,2025-12-18,Pune,Cafeteria,Prepared Meals,28.49,137.55,3918.76,Overproduction,Animal Feed
+337,2025-12-18,Mumbai,Supermarket,Meat,12.05,269.53,3247.8,Expired,Landfill
+853,2025-12-18,Pune,Cafeteria,Grains,7.12,51.48,366.53,Overproduction,Donated
+466,2025-12-19,Nagpur,Restaurant,Meat,19.47,220.52,4293.53,Storage Issues,Donated
+609,2025-12-19,Pune,Supermarket,Dairy,10.78,85.61,922.89,Expired,Composted
+797,2025-12-20,Mumbai,Restaurant,Vegetables,6.65,28.44,189.09,Storage Issues,Composted
+417,2025-12-20,Mumbai,Restaurant,Prepared Meals,3.12,113.9,355.37,Demand Forecast Error,Donated
+355,2025-12-20,Mumbai,Hotel,Meat,7.21,211.17,1522.51,Demand Forecast Error,Composted
+208,2025-12-20,Pune,Restaurant,Dairy,5.6,74.19,415.49,Demand Forecast Error,Landfill
+861,2025-12-20,Mumbai,Household,Prepared Meals,6.49,140.58,912.38,Damaged,Composted
+64,2025-12-20,Nagpur,Supermarket,Bakery,5.97,81.96,489.28,Overproduction,Animal Feed
+959,2025-12-21,Pune,Cafeteria,Prepared Meals,2.51,129.63,325.37,Expired,Composted
+46,2025-12-21,Dhule,Hotel,Grains,4.52,46.91,212.02,Demand Forecast Error,Composted
+404,2025-12-21,Nagpur,Restaurant,Bakery,14.69,101.63,1492.91,Demand Forecast Error,Donated
+441,2025-12-22,Pune,Supermarket,Bakery,18.35,90.49,1660.43,Overproduction,Composted
+325,2025-12-22,Mumbai,Supermarket,Dairy,16.56,75.51,1250.5,Expired,Landfill
+947,2025-12-22,Pune,Restaurant,Dairy,8.49,64.92,551.18,Demand Forecast Error,Donated
+12,2025-12-23,Nagpur,Supermarket,Prepared Meals,18.57,138.5,2571.98,Overproduction,Landfill
+894,2025-12-24,Mumbai,Household,Prepared Meals,11.1,175.8,1951.42,Overproduction,Composted
+914,2025-12-24,Pune,Restaurant,Prepared Meals,13.93,180.55,2515.08,Overproduction,Donated
+594,2025-12-24,Pune,Restaurant,Meat,10.7,170.91,1828.76,Overproduction,Landfill
+851,2025-12-24,Mumbai,Household,Prepared Meals,5.69,109.57,623.46,Damaged,Animal Feed
+1198,2025-12-25,Nagpur,Restaurant,Dairy,5.51,81.04,446.51,Demand Forecast Error,Animal Feed
+141,2025-12-25,Pune,Restaurant,Bakery,30.42,86.8,2640.49,Overproduction,Composted
+555,2025-12-26,Pune,Supermarket,Vegetables,8.41,39.55,332.61,Demand Forecast Error,Donated
+772,2025-12-27,Dhule,Hotel,Meat,15.24,181.24,2762.08,Storage Issues,Landfill
+1082,2025-12-28,Pune,Restaurant,Grains,11.41,56.29,642.31,Damaged,Donated
+1088,2025-12-28,Mumbai,Household,Vegetables,13.08,41.88,547.76,Overproduction,Landfill
+347,2025-12-28,Nagpur,Restaurant,Prepared Meals,20.98,105.1,2204.98,Storage Issues,Landfill
+265,2025-12-28,Pune,Supermarket,Bakery,14.48,75.93,1099.45,Expired,Composted
+356,2025-12-29,Pune,Household,Grains,12.91,34.43,444.43,Storage Issues,Landfill
+145,2025-12-29,Nagpur,Cafeteria,Vegetables,2.54,36.38,92.41,Storage Issues,Composted
+1056,2025-12-30,Nagpur,Household,Fruits,10.86,66.38,720.93,Overproduction,Composted
+161,2025-12-30,Dhule,Hotel,Prepared Meals,20.17,142.72,2878.69,Demand Forecast Error,Donated
+691,2025-12-30,Pune,Household,Vegetables,12.61,44.59,562.33,Damaged,Donated
+810,2025-12-30,Nagpur,Supermarket,Prepared Meals,18.6,167.68,3118.77,Expired,Landfill
+511,2025-12-30,Dhule,Household,Bakery,9.91,98.13,972.49,Overproduction,Composted
+1117,2025-12-30,Mumbai,Restaurant,Fruits,9.03,47.35,427.54,Damaged,Donated
+1169,2025-12-31,Mumbai,Hotel,Bakery,4.92,108.96,536.11,Expired,Composted
+401,2025-12-31,Pune,Restaurant,Bakery,14.2,76.53,1086.71,Demand Forecast Error,Donated
+820,2025-12-31,Nagpur,Household,Meat,2.35,275.88,648.32,Storage Issues,Donated
